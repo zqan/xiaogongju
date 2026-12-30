@@ -2,5 +2,8 @@
 
 精选自用小工具索引：汐影、路引、轻记、马车、聆听、观山、通途。
 
-- 在线页面：https://zqan.github.io/xiaogongju/
+- GitHub Pages：https://zqan.github.io/xiaogongju/
+- Cloudflare Pages：https://zqan-xiaogongju.pages.dev/
 - Gitee 索引来源：https://gitee.com/zqan/xiaogongju
+
+`main` 分支由 GitHub Actions 自动部署到 Cloudflare Pages（`.github/workflows/deploy-cf-pages.yml`）。
