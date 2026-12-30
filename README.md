@@ -7,3 +7,5 @@
 - Gitee 索引来源：https://gitee.com/zqan/xiaogongju
 
 `main` 分支由 GitHub Actions 自动部署到 Cloudflare Pages（`.github/workflows/deploy-cf-pages.yml`）。
+
+当前版本：`v0.0.1`
