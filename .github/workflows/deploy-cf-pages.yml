@@ -35,16 +35,16 @@ jobs:
           fi
           status=$(curl -sS -o /tmp/project.json -w "%{http_code}" \
             -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
-            "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects/zqan-xiaogongju")
+            "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects/zqan")
           if [ "$status" = "200" ]; then
             echo "Cloudflare Pages 项目已存在"
             exit 0
           fi
-          echo "创建 Cloudflare Pages 项目 zqan-xiaogongju..."
+          echo "创建 Cloudflare Pages 项目 zqan..."
           response=$(curl -sS -X POST \
             -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
             -H "Content-Type: application/json" \
-            --data '{"name":"zqan-xiaogongju","production_branch":"main"}' \
+            --data '{"name":"zqan","production_branch":"main"}' \
             "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects")
           echo "$response"
           echo "$response" | jq -e '.success == true' >/dev/null
@@ -55,4 +55,4 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           wranglerVersion: "4"
-          command: pages deploy dist --project-name=zqan-xiaogongju --branch=main
+          command: pages deploy dist --project-name=zqan --branch=main
