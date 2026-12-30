@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>小工具 · 工具索引</title>
+  <meta name="description" content="精选自用小工具索引：汐影、路引、轻记、马车、聆听、观山、通途。">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%230A84FF'/%3E%3Cstop offset='1' stop-color='%235E5CE6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Crect x='15' y='15' width='14' height='14' rx='5' fill='white'/%3E%3Crect x='35' y='15' width='14' height='14' rx='5' fill='white' opacity='.76'/%3E%3Crect x='15' y='35' width='14' height='14' rx='5' fill='white' opacity='.76'/%3E%3Crect x='35' y='35' width='14' height='14' rx='5' fill='white'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #F2F2F7;
+      --bg-elevated: #FFFFFF;
+      --card: rgba(255, 255, 255, 0.92);
+      --card-solid: #FFFFFF;
+      --text: #1C1C1E;
+      --text-2: #6E6E73;
+      --text-3: #8E8E93;
+      --line: rgba(60, 60, 67, 0.1);
+      --line-strong: rgba(60, 60, 67, 0.16);
+      --blue: #007AFF;
+      --blue-press: #0065D9;
+      --blue-soft: rgba(0, 122, 255, 0.1);
+      --fill: rgba(118, 118, 128, 0.12);
+      --fill-hover: rgba(118, 118, 128, 0.18);
+      --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.03), 0 12px 32px rgba(0, 0, 0, 0.045);
+      --shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.04), 0 20px 44px rgba(0, 0, 0, 0.085);
+      --nav-bg: rgba(242, 242, 247, 0.78);
+      --green: #248A3D;
+      --green-soft: rgba(52, 199, 89, 0.13);
+      --purple: #7048E8;
+      --purple-soft: rgba(175, 82, 222, 0.12);
+      --blue-tag: #0062CC;
+      --blue-tag-soft: rgba(0, 122, 255, 0.11);
+      --radius-card: 28px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --bg-elevated: #1C1C1E;
+        --card: rgba(28, 28, 30, 0.86);
+        --card-solid: #1C1C1E;
+        --text: #F5F5F7;
+        --text-2: #A1A1A6;
+        --text-3: #8E8E93;
+        --line: rgba(255, 255, 255, 0.09);
+        --line-strong: rgba(255, 255, 255, 0.15);
+        --blue: #0A84FF;
+        --blue-press: #409CFF;
+        --blue-soft: rgba(10, 132, 255, 0.16);
+        --fill: rgba(118, 118, 128, 0.24);
+        --fill-hover: rgba(118, 118, 128, 0.34);
+        --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 12px 32px rgba(0, 0, 0, 0.35);
+        --shadow-hover: 0 1px 0 rgba(255, 255, 255, 0.06) inset, 0 20px 44px rgba(0, 0, 0, 0.5);
+        --nav-bg: rgba(0, 0, 0, 0.7);
+        --green: #30D158;
+        --green-soft: rgba(48, 209, 88, 0.15);
+        --purple: #BF5AF2;
+        --purple-soft: rgba(191, 90, 242, 0.16);
+        --blue-tag: #64D2FF;
+        --blue-tag-soft: rgba(10, 132, 255, 0.18);
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      min-height: 100vh;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(560px 360px at 15% -6%, rgba(10, 132, 255, 0.13), transparent 68%),
+        radial-gradient(520px 340px at 92% -4%, rgba(191, 90, 242, 0.1), transparent 70%),
+        radial-gradient(460px 300px at 50% 100%, rgba(48, 209, 88, 0.05), transparent 72%);
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button, input { font: inherit; color: inherit; }
+    ::selection { background: rgba(0, 122, 255, 0.22); }
+
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      padding-top: env(safe-area-inset-top);
+      background: var(--nav-bg);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      backdrop-filter: saturate(180%) blur(20px);
+      border-bottom: 0.5px solid var(--line);
+    }
+    .nav-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 11px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3px;
+      padding: 7px;
+      background: linear-gradient(145deg, #0A84FF, #5E5CE6 62%, #BF5AF2);
+      box-shadow: 0 4px 10px rgba(10, 132, 255, 0.28);
+    }
+    .brand-mark span { background: #fff; border-radius: 2.5px; }
+    .brand-mark span:nth-child(2) { opacity: 0.72; }
+    .brand-mark span:nth-child(3) { opacity: 0.72; }
+    .nav-links { display: flex; align-items: center; gap: 8px; }
+    .nav-links a {
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-2);
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .nav-links a:hover { background: var(--fill); color: var(--text); }
+
+    main {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 24px calc(56px + env(safe-area-inset-bottom));
+    }
+
+    .hero {
+      padding: 68px 0 42px;
+      text-align: center;
+    }
+    .hero-icon {
+      width: 88px;
+      height: 88px;
+      margin: 0 auto 24px;
+      padding: 23px;
+      border-radius: 24px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      background: linear-gradient(145deg, #0A84FF 0%, #5E5CE6 58%, #BF5AF2 100%);
+      box-shadow: 0 14px 30px rgba(10, 132, 255, 0.28), 0 5px 12px rgba(94, 92, 230, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.32);
+    }
+    .hero-icon span { border-radius: 5px; background: #fff; }
+    .hero-icon span:nth-child(2) { opacity: 0.74; }
+    .hero-icon span:nth-child(3) { opacity: 0.74; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 12px;
+      margin-bottom: 14px;
+      border-radius: 999px;
+      background: var(--green-soft);
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+    .eyebrow .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: currentColor;
+      box-shadow: 0 0 0 3px color-mix(in srgb, currentColor 18%, transparent);
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(44px, 7vw, 64px);
+      line-height: 1.06;
+      font-weight: 800;
+      letter-spacing: -0.045em;
+    }
+    .hero-sub {
+      margin: 16px auto 0;
+      max-width: 500px;
+      font-size: 17px;
+      line-height: 1.55;
+      color: var(--text-2);
+      letter-spacing: 0.005em;
+    }
+    .hero-stats {
+      margin-top: 20px;
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+    }
+    .stat-pill {
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: var(--card);
+      border: 0.5px solid var(--line);
+      color: var(--text-2);
+      font-size: 13px;
+      font-weight: 500;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+    }
+    .stat-pill strong { color: var(--text); font-weight: 650; }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin: 6px 0 24px;
+    }
+    .search {
+      position: relative;
+      flex: 1 1 300px;
+      max-width: 460px;
+    }
+    .search svg {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      width: 17px;
+      height: 17px;
+      transform: translateY(-50%);
+      color: var(--text-3);
+      pointer-events: none;
+    }
+    .search input {
+      width: 100%;
+      height: 42px;
+      padding: 0 42px 0 40px;
+      border: 1px solid transparent;
+      border-radius: 14px;
+      background: var(--fill);
+      outline: none;
+      font-size: 15px;
+      transition: background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      -webkit-appearance: none;
+      appearance: none;
+    }
+    .search input::placeholder { color: var(--text-3); }
+    .search input:focus {
+      background: var(--card-solid);
+      border-color: color-mix(in srgb, var(--blue) 45%, transparent);
+      box-shadow: 0 0 0 4px color-mix(in srgb, var(--blue) 13%, transparent);
+    }
+    .search-clear {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 26px;
+      height: 26px;
+      border: 0;
+      border-radius: 50%;
+      background: var(--fill-hover);
+      color: var(--text-2);
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      line-height: 1;
+    }
+    .search.has-value .search-clear { display: inline-flex; }
+
+    .segmented {
+      display: inline-flex;
+      gap: 2px;
+      padding: 3px;
+      border-radius: 13px;
+      background: var(--fill);
+      max-width: 100%;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .segmented::-webkit-scrollbar { display: none; }
+    .segmented button {
+      border: 0;
+      background: transparent;
+      padding: 7px 16px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-2);
+      white-space: nowrap;
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .segmented button:hover { color: var(--text); }
+    .segmented button.active {
+      background: var(--card-solid);
+      color: var(--text);
+      font-weight: 600;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 0 0 0.5px rgba(0, 0, 0, 0.04);
+    }
+    @media (prefers-color-scheme: dark) {
+      .segmented button.active { background: #636366; color: #fff; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3); }
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin: 0 4px 16px;
+    }
+    .section-head h2 {
+      margin: 0;
+      font-size: 22px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .section-head .count { font-size: 13px; color: var(--text-3); }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+      padding: 24px;
+      border-radius: var(--radius-card);
+      background: var(--card);
+      border: 0.5px solid var(--line);
+      box-shadow: var(--shadow-card);
+      -webkit-backdrop-filter: blur(18px);
+      backdrop-filter: blur(18px);
+      transition: transform 0.28s cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+    }
+    @media (hover: hover) {
+      .card:hover {
+        transform: translateY(-3px);
+        box-shadow: var(--shadow-hover);
+        border-color: var(--line-strong);
+      }
+    }
+    .card[hidden] { display: none; }
+
+    .card-head {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 16px;
+    }
+    .app-icon {
+      flex: 0 0 auto;
+      width: 56px;
+      height: 56px;
+      border-radius: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      box-shadow: 0 7px 16px rgba(0, 0, 0, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+    }
+    .app-icon svg { width: 30px; height: 30px; display: block; }
+    .icon-xiying { background: linear-gradient(145deg, #5AC8FA, #007AFF 56%, #5856D6); }
+    .icon-ting { background: linear-gradient(145deg, #FF9F0A, #FF375F 58%, #BF5AF2); }
+    .icon-luyin { background: linear-gradient(145deg, #30D158, #00C7BE 54%, #007AFF); }
+    .icon-qingji { background: linear-gradient(145deg, #FFD60A, #FF9F0A 54%, #FF6B22); }
+    .icon-mache { background: linear-gradient(145deg, #64D2FF, #0A84FF 54%, #3634F0); }
+    .icon-guanshan { background: linear-gradient(145deg, #30D158, #00C7BE 60%, #1D8A8A); }
+    .icon-tongtu { background: linear-gradient(145deg, #BF5AF2, #7D5CFF 54%, #5E5CE6); }
+
+    .title-wrap { min-width: 0; flex: 1; }
+    .title-line { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+    .title-line h3 {
+      margin: 0;
+      font-size: 19px;
+      line-height: 1.25;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+    .platform {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      line-height: 1.5;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+    }
+    .platform.win { background: var(--blue-tag-soft); color: var(--blue-tag); }
+    .platform.android { background: var(--green-soft); color: var(--green); }
+    .platform.multi { background: var(--purple-soft); color: var(--purple); }
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-top: 4px;
+      font-size: 12.5px;
+      color: var(--text-3);
+      font-variant-numeric: tabular-nums;
+    }
+    .card-meta .version { color: var(--text-2); font-weight: 600; }
+    .card-meta .sep { opacity: 0.55; }
+
+    .desc {
+      margin: 0 0 20px;
+      font-size: 14.5px;
+      line-height: 1.7;
+      color: var(--text-2);
+      text-wrap: pretty;
+      letter-spacing: 0.004em;
+    }
+
+    .actions {
+      margin-top: auto;
+      padding-top: 16px;
+      border-top: 0.5px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 36px;
+      padding: 0 15px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: transform 0.15s ease, background 0.2s ease, color 0.2s ease, opacity 0.2s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .btn svg { width: 14px; height: 14px; flex: 0 0 auto; }
+    .btn:active { transform: scale(0.97); }
+    .btn.primary { background: var(--blue); color: #fff; box-shadow: 0 4px 12px color-mix(in srgb, var(--blue) 28%, transparent); }
+    .btn.primary:hover { background: var(--blue-press); }
+    .btn.soft { background: var(--blue-soft); color: var(--blue); }
+    .btn.soft:hover { background: color-mix(in srgb, var(--blue) 18%, transparent); }
+    .btn.ghost { background: transparent; color: var(--text-2); padding: 0 10px; }
+    .btn.ghost:hover { background: var(--fill); color: var(--text); }
+
+    .empty {
+      padding: 58px 20px;
+      text-align: center;
+      border-radius: var(--radius-card);
+      background: var(--card);
+      border: 0.5px solid var(--line);
+      color: var(--text-2);
+    }
+    .empty strong { display: block; margin-bottom: 6px; color: var(--text); font-size: 17px; }
+    .empty button {
+      margin-top: 16px;
+      border: 0;
+      border-radius: 999px;
+      padding: 9px 18px;
+      background: var(--blue-soft);
+      color: var(--blue);
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    footer {
+      margin-top: 52px;
+      padding-top: 24px;
+      border-top: 0.5px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--text-3);
+      font-size: 12.5px;
+      line-height: 1.7;
+    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 14px; }
+    .footer-links a { color: var(--text-2); transition: color 0.2s ease; }
+    .footer-links a:hover { color: var(--blue); }
+
+    @media (max-width: 760px) {
+      .nav-inner { padding: 10px 18px; }
+      main { padding: 0 16px calc(44px + env(safe-area-inset-bottom)); }
+      .hero { padding: 46px 0 32px; }
+      .hero-icon { width: 78px; height: 78px; padding: 20px; border-radius: 21px; margin-bottom: 20px; }
+      .hero-sub { font-size: 16px; }
+      .controls { align-items: stretch; margin-bottom: 20px; }
+      .search { max-width: none; flex-basis: 100%; }
+      .segmented { width: 100%; justify-content: space-between; }
+      .segmented button { flex: 1; padding: 7px 10px; }
+      .grid { grid-template-columns: 1fr; gap: 14px; }
+      .card { padding: 20px; border-radius: 24px; }
+      .app-icon { width: 52px; height: 52px; border-radius: 14px; }
+      .app-icon svg { width: 28px; height: 28px; }
+      .btn { min-height: 38px; padding: 0 16px; }
+      footer { margin-top: 36px; flex-direction: column; align-items: flex-start; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="小工具首页">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        <span>小工具</span>
+      </a>
+      <nav class="nav-links" aria-label="相关仓库">
+        <a href="https://github.com/zqan/xiaogongju" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://gitee.com/zqan/xiaogongju" target="_blank" rel="noopener">Gitee</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-icon" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <div class="eyebrow"><span class="dot"></span>持续更新中</div>
+      <h1>小工具</h1>
+      <p class="hero-sub">精选自用小工具，简单、顺手、持续打磨。</p>
+      <div class="hero-stats" aria-label="工具统计">
+        <span class="stat-pill"><strong>9</strong> 款工具</span>
+        <span class="stat-pill"><strong>5</strong> 电脑端</span>
+        <span class="stat-pill"><strong>3</strong> 安卓端</span>
+        <span class="stat-pill"><strong>1</strong> 多端</span>
+        <span class="stat-pill">更新于 2026-12-30</span>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="筛选工具">
+      <label class="search" id="searchBox">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.2-4.2"/></svg>
+        <input id="searchInput" type="search" placeholder="搜索工具、功能或平台" autocomplete="off" aria-label="搜索工具">
+        <button class="search-clear" id="searchClear" type="button" aria-label="清空搜索">×</button>
+      </label>
+      <div class="segmented" role="tablist" aria-label="按平台筛选">
+        <button type="button" data-filter="all" class="active" aria-pressed="true">全部</button>
+        <button type="button" data-filter="win" aria-pressed="false">电脑</button>
+        <button type="button" data-filter="android" aria-pressed="false">安卓</button>
+        <button type="button" data-filter="multi" aria-pressed="false">多端</button>
+      </div>
+    </section>
+
+    <div class="section-head">
+      <h2>工具索引</h2>
+      <span class="count" id="resultCount">共 9 款</span>
+    </div>
+
+    <section class="grid" id="grid" aria-live="polite">
+      <!-- 汐影 -->
+      <article class="card" data-platform="win" data-search="汐影 影视点播 电视直播 Windows 毛玻璃 TVBox 聚合搜索 字幕 画中画 HLS 下载管理 EPG">
+        <div class="card-head">
+          <div class="app-icon icon-xiying" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="12" width="32" height="24" rx="7"/><path d="M21 19.5l9 4.5-9 4.5z" fill="currentColor" stroke="none"/><path d="M18 8.5l4 3.5M30 8.5l-4 3.5"/></svg>
+          </div>
+          <div class="title-wrap">
+            <div class="title-line"><h3>汐影</h3><span class="platform win">Windows</span></div>
+            <div class="card-meta"><span class="version">v0.2.8</span><span class="sep">·</span><span>2026-12-30</span></div>
+          </div>
+        </div>
+        <p class="desc">影视点播 + 电视直播（Windows）0.2.8：macOS 风格毛玻璃新界面、首次启动向导可多选 TVBox 源；新增聚合搜索与历史、收藏/历史独立页、时间点书签、字幕偏移/样式/外挂拖放、画面比例/旋转/镜像/亮度/对比度/饱和度、截图/复制画面/画中画、单集循环/连播倒计时/防误触锁定、线路测速一键切最快、HLS 多音轨/内嵌字幕/多码率、下载管理搜索排序筛选与本地播放；直播收藏/最近/排序/智能搜索/只切收藏切台/EPG 自动换档/断流重连。</p>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/zqan/xiying-release/releases/download/xiying-0.2.8/xiying-0.2.8-win64-setup.exe" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>直接下载</a>
+          <a class="btn soft" href="https://ghproxy.io/https://github.com/zqan/xiying-release/releases/download/xiying-0.2.8/xiying-0.2.8-win64-setup.exe" target="_blank" rel="noopener">ghproxy 代理</a>
+          <a class="btn ghost" href="https://github.com/zqan/xiying-release#readme" target="_blank" rel="noopener">说明<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+
+      <!-- 汐影·安卓版 -->
+      <article class="card" data-platform="android" data-search="汐影 安卓版 Android arm64 影视点播 TVBox 海报 聚合搜索 下载管理 直播">
+        <div class="card-head">
+          <div class="app-icon icon-xiying" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="12" width="32" height="24" rx="7"/><path d="M21 19.5l9 4.5-9 4.5z" fill="currentColor" stroke="none"/><path d="M18 8.5l4 3.5M30 8.5l-4 3.5"/></svg>
+          </div>
+          <div class="title-wrap">
+            <div class="title-line"><h3>汐影·安卓版</h3><span class="platform android">Android</span></div>
+            <div class="card-meta"><span class="version">v0.2.8</span><span class="sep">·</span><span>2026-12-30</span></div>
+          </div>
+        </div>
+        <p class="desc">同内核 Android 版（arm64）0.2.8：iOS 风格三列海报、底部悬浮标签栏与底部抽屉向导，首次向导可多选 TVBox 源；同步桌面版聚合搜索/收藏历史/书签/字幕与画面调节/下载管理/直播收藏与智能搜索/云端更新检测。</p>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/zqan/xiying-release/releases/download/xiying-android-0.2.8/xiying-android-0.2.8-arm64.apk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>直接下载</a>
+          <a class="btn soft" href="https://ghproxy.io/https://github.com/zqan/xiying-release/releases/download/xiying-android-0.2.8/xiying-android-0.2.8-arm64.apk" target="_blank" rel="noopener">ghproxy 代理</a>
+          <a class="btn ghost" href="https://github.com/zqan/xiying-release#readme" target="_blank" rel="noopener">说明<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+
+      <!-- 路引 -->
+      <article class="card" data-platform="win" data-search="路引 五合一 网络 系统工具 DNS 筛选 网络诊断 局域网共享 快捷操作 HTTP 打印 Windows Win7">
+        <div class="card-head">
+          <div class="app-icon icon-luyin" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="14" r="3.8"/><circle cx="35" cy="34" r="3.8"/><path d="M17 14h10a5.5 5.5 0 0 1 0 11h-6a5.5 5.5 0 0 0 0 11h10"/></svg>
+          </div>
+          <div class="title-wrap">
+            <div class="title-line"><h3>路引</h3><span class="platform win">Windows</span></div>
+            <div class="card-meta"><span class="version">v1.0.2</span><span class="sep">·</span><span>2026-12-29</span></div>
+          </div>
+        </div>
+        <p class="desc">五合一网络与系统工具：DNS 筛选、网络诊断、局域网共享、快捷操作、HTTP 打印。</p>
+        <div class="actions">
+          <a class="btn primary" href="https://gitee.com/zqan/luyin-release/releases/download/luyin-1.0.2/luyin-1.0.2-windows-x64.zip" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>标准版</a>
+          <a class="btn soft" href="https://gitee.com/zqan/luyin-release/releases/download/luyin-1.0.2/luyin-1.0.2-win7-x64.zip" target="_blank" rel="noopener">Win7 版</a>
+          <a class="btn ghost" href="https://gitee.com/zqan/luyin-release" target="_blank" rel="noopener">说明<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+
+      <!-- 轻记 -->
+      <article class="card" data-platform="win" data-search="轻记 Rust Markdown 记事本 macOS 文本 代码 查找替换 A4 分页 公式表格 Windows">
+        <div class="card-head">
+          <div class="app-icon icon-qingji" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="11" y="8" width="26" height="32" rx="7"/><path d="M17 18h14M17 24h14M17 30h8"/></svg>
+          </div>
+          <div class="title-wrap">
+            <div class="title-line"><h3>轻记</h3><span class="platform win">Windows</span></div>
+            <div class="card-meta"><span class="version">v1.0.3</span><span class="sep">·</span><span>2026-12-30</span></div>
+          </div>
+        </div>
+        <p class="desc">纯 Rust 自绘 Markdown 记事本：macOS 浅色界面、文本/代码双模式、查找替换、A4 分页、公式表格、文件关联。</p>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/zqan/qingji-release/releases/download/v1.0.3/Qingji-1.0.3-setup.exe" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>直接下载</a>
+          <a class="btn soft" href="https://ghproxy.io/https://github.com/zqan/qingji-release/releases/download/v1.0.3/Qingji-1.0.3-setup.exe" target="_blank" rel="noopener">ghproxy 代理</a>
+          <a class="btn ghost" href="https://github.com/zqan/qingji-release#readme" target="_blank" rel="noopener">说明<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+
+      <!-- 马车 -->
+      <article class="card" data-platform="win" data-search="马车 下载器 浏览器 HTTP BT 磁力 流媒体 自研内核 IDM 确认窗 磁力搜索 便携版 Windows">
+        <div class="card-head">
+          <div class="app-icon icon-mache" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M24 9v21m0 0l-7-7m7 7l7-7"/><path d="M11 36h26"/><path d="M34 11l3 3-3 3"/></svg>
+          </div>
+          <div class="title-wrap">
+            <div class="title-line"><h3>马车</h3><span class="platform win">Windows</span></div>
+            <div class="card-meta"><span class="version">v1.2.8</span><span class="sep">·</span><span>2026-12-24</span></div>
+          </div>
+        </div>
+        <p class="desc">浏览器右键/点击即下，HTTP / BT / 磁力 / 流媒体全自研内核，类 IDM 确认窗 + 磁力搜索 + 便携版。</p>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/zqan/mache-release/releases/download/mache-1.2.8/mache-1.2.8-portable.7z" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>直接下载</a>
+          <a class="btn soft" href="https://ghproxy.io/https://github.com/zqan/mache-release/releases/download/mache-1.2.8/mache-1.2.8-portable.7z" target="_blank" rel="noopener">ghproxy 代理</a>
+          <a class="btn soft" href="https://gitee.com/zqan/mache/releases/download/mache-1.2.8/mache-1.2.8-portable.7z" target="_blank" rel="noopener">Gitee 备用</a>
+          <a class="btn ghost" href="https://github.com/zqan/mache-release#readme" target="_blank" rel="noopener">说明<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+
+      <!-- 聆听·电脑版 -->
+      <article class="card" data-platform="win" data-search="聆听 电脑版 音乐播放器 聚合 歌单 榜单 插件市场 加密平台 软件 DSP Windows">
+        <div class="card-head">
+          <div class="app-icon icon-ting" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 27v-4a13 13 0 0 1 26 0v4"/><rect x="7.5" y="25" width="7.5" height="13" rx="3.75"/><rect x="33" y="25" width="7.5" height="13" rx="3.75"/></svg>
+          </div>
+          <div class="title-wrap">
+            <div class="title-line"><h3>聆听·电脑版</h3><span class="platform win">Windows</span></div>
+            <div class="card-meta"><span class="version">v1.0.40</span><span class="sep">·</span><span>2026-12-30</span></div>
+          </div>
+        </div>
+        <p class="desc">聚合音乐播放器：11 平台搜索/歌单/榜单，插件市场与加密平台 1/2/3，统一并发取址与软件 DSP。</p>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.40/lingting-desktop-1.0.40-x64.msi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>直接下载</a>
+          <a class="btn soft" href="https://ghproxy.io/https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.40/lingting-desktop-1.0.40-x64.msi" target="_blank" rel="noopener">ghproxy 代理</a>
+          <a class="btn ghost" href="https://github.com/zqan/lingting-release#readme" target="_blank" rel="noopener">说明<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+
+      <!-- 聆听·安卓版 -->
+      <article class="card" data-platform="android" data-search="聆听 安卓版 Android 音乐播放器 歌单 随机队列 预取 MSEB EQ Crossfeed 压缩">
+        <div class="card-head">
+          <div class="app-icon icon-ting" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 27v-4a13 13 0 0 1 26 0v4"/><rect x="7.5" y="25" width="7.5" height="13" rx="3.75"/><rect x="33" y="25" width="7.5" height="13" rx="3.75"/></svg>
+          </div>
+          <div class="title-wrap">
+            <div class="title-line"><h3>聆听·安卓版</h3><span class="platform android">Android</span></div>
+            <div class="card-meta"><span class="version">v1.0.41</span><span class="sep">·</span><span>2026-12-30</span></div>
+          </div>
+        </div>
+        <p class="desc">同内核 Android 版：大歌单与随机队列、整首预取、MSEB/EQ/Crossfeed 与三段压缩。</p>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/zqan/lingting-release/releases/download/lingting-android-1.0.41/lingting-android-1.0.41.apk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>直接下载</a>
+          <a class="btn soft" href="https://ghproxy.io/https://github.com/zqan/lingting-release/releases/download/lingting-android-1.0.41/lingting-android-1.0.41.apk" target="_blank" rel="noopener">ghproxy 代理</a>
+          <a class="btn ghost" href="https://github.com/zqan/lingting-release#readme" target="_blank" rel="noopener">说明<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+
+      <!-- 观山·安卓版 -->
+      <article class="card" data-platform="android" data-search="观山 安卓版 Android DNS 去广告 AdGuard 规则 HTTPDNS 元素隐藏 HTML 过滤 脚本 JSONPath CSP">
+        <div class="card-head">
+          <div class="app-icon icon-guanshan" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 8l13 5v9c0 8-5.5 13.7-13 16-7.5-2.3-13-8-13-16v-9z"/><path d="M18.5 24l4 4 7-8"/></svg>
+          </div>
+          <div class="title-wrap">
+            <div class="title-line"><h3>观山·安卓版</h3><span class="platform android">Android</span></div>
+            <div class="card-meta"><span class="version">v0.2.9</span><span class="sep">·</span><span>2026-12-29</span></div>
+          </div>
+        </div>
+        <p class="desc">只做 DNS 解析与去广告（Android 10+）：AdGuard 4.x 风格四页界面；动作规则与 DNS 重写、负缓存/HTTPDNS 端点拦截、元素隐藏/HTML 过滤、脚本与 JSONPath 裁剪、注入提前与 CSP 中和；规则每天/每周更新（ETag）。</p>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/zqan/guanshan-release/releases/download/guanshan-android-0.2.9/guanshan-android-0.2.9.apk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>直接下载</a>
+          <a class="btn soft" href="https://ghproxy.io/https://github.com/zqan/guanshan-release/releases/download/guanshan-android-0.2.9/guanshan-android-0.2.9.apk" target="_blank" rel="noopener">ghproxy 代理</a>
+          <a class="btn soft" href="https://gitee.com/zqan/guanshan-release/releases/download/guanshan-android-0.2.9/guanshan-android-0.2.9.apk" target="_blank" rel="noopener">Gitee 备用</a>
+          <a class="btn ghost" href="https://gitee.com/zqan/guanshan-release#readme" target="_blank" rel="noopener">说明<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+
+      <!-- 通途 -->
+      <article class="card" data-platform="multi" data-search="通途 局域网 文件共享 加密聊天 FTP HTTP WebDAV S3 TFTP DLNA LocalSend 安卓 PXE 装机 Windows">
+        <div class="card-head">
+          <div class="app-icon icon-tongtu" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="18" r="3.6"/><circle cx="34" cy="13" r="3.6"/><circle cx="34" cy="35" r="3.6"/><path d="M20.4 17.3l10-3M20.4 20l10 12"/></svg>
+          </div>
+          <div class="title-wrap">
+            <div class="title-line"><h3>通途</h3><span class="platform multi">多端</span></div>
+            <div class="card-meta"><span class="version">v1.0.2</span><span class="sep">·</span><span>2026-12-26</span></div>
+          </div>
+        </div>
+        <p class="desc">局域网文件共享与加密聊天：FTP/HTTP/WebDAV/S3/TFTP/DLNA + LocalSend，安卓端与 PXE 装机。</p>
+        <div class="actions">
+          <a class="btn primary" href="https://gitee.com/zqan/xiaogongju/releases/download/tongtu-1.0.2/tongtu-1.0.2-windows-x64.exe" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>Windows</a>
+          <a class="btn soft" href="https://gitee.com/zqan/xiaogongju/releases/download/tongtu-1.0.2/tongtu-android-1.0.2.apk" target="_blank" rel="noopener">安卓 APK</a>
+          <a class="btn soft" href="https://gitee.com/zqan/xiaogongju/releases/download/tongtu-1.0.2/tongtu-pxe-1.0.2.exe" target="_blank" rel="noopener">PXE</a>
+          <a class="btn ghost" href="https://gitee.com/zqan/xiaogongju/releases/tag/tongtu-1.0.2" target="_blank" rel="noopener">说明<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+    </section>
+
+    <div class="empty" id="emptyState" hidden>
+      <strong>没有找到匹配的工具</strong>
+      换个关键词，或者清除平台筛选再试试。
+      <br>
+      <button type="button" id="resetAll">清除筛选</button>
+    </div>
+
+    <footer>
+      <span>小工具 · 内容整理自 Gitee 小工具索引</span>
+      <div class="footer-links">
+        <a href="https://github.com/zqan/xiaogongju" target="_blank" rel="noopener">GitHub 仓库</a>
+        <a href="https://gitee.com/zqan/xiaogongju" target="_blank" rel="noopener">Gitee 仓库</a>
+        <span>更新于 2026-12-30</span>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    (() => {
+      const input = document.getElementById('searchInput');
+      const searchBox = document.getElementById('searchBox');
+      const clearBtn = document.getElementById('searchClear');
+      const cards = Array.from(document.querySelectorAll('.card'));
+      const filterBtns = Array.from(document.querySelectorAll('.segmented button'));
+      const resultCount = document.getElementById('resultCount');
+      const emptyState = document.getElementById('emptyState');
+      const resetAll = document.getElementById('resetAll');
+      let activeFilter = 'all';
+
+      const normalize = (s) => (s || '').toLowerCase().replace(/\s+/g, ' ').trim();
+
+      function applyFilters() {
+        const query = normalize(input.value);
+        let visible = 0;
+
+        cards.forEach((card) => {
+          const matchesPlatform = activeFilter === 'all' || card.dataset.platform === activeFilter;
+          const haystack = normalize(card.dataset.search + ' ' + card.textContent);
+          const matchesQuery = !query || query.split(' ').every((term) => haystack.includes(term));
+          const show = matchesPlatform && matchesQuery;
+          card.hidden = !show;
+          if (show) visible += 1;
+        });
+
+        resultCount.textContent = visible === cards.length ? `共 ${cards.length} 款` : `显示 ${visible} / ${cards.length} 款`;
+        emptyState.hidden = visible !== 0;
+      }
+
+      input.addEventListener('input', () => {
+        searchBox.classList.toggle('has-value', input.value.length > 0);
+        applyFilters();
+      });
+
+      clearBtn.addEventListener('click', () => {
+        input.value = '';
+        searchBox.classList.remove('has-value');
+        input.focus();
+        applyFilters();
+      });
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeFilter = btn.dataset.filter;
+          filterBtns.forEach((b) => {
+            const active = b === btn;
+            b.classList.toggle('active', active);
+            b.setAttribute('aria-pressed', String(active));
+          });
+          applyFilters();
+        });
+      });
+
+      resetAll.addEventListener('click', () => {
+        input.value = '';
+        searchBox.classList.remove('has-value');
+        activeFilter = 'all';
+        filterBtns.forEach((b) => {
+          const active = b.dataset.filter === 'all';
+          b.classList.toggle('active', active);
+          b.setAttribute('aria-pressed', String(active));
+        });
+        applyFilters();
+      });
+
+      applyFilters();
+    })();
+  </script>
+</body>
+</html>
