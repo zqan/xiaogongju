@@ -792,8 +792,8 @@
               <span class="log-tag">Windows</span>
             </div>
             <div class="changelog-item">
-              <div class="log-meta"><span class="log-version">v1.0.2</span><span class="log-date">2026-12-29</span></div>
-              <div class="log-main"><span class="log-app">路引</span><span class="log-desc">HTTP 打印真共享改为服务端直连打印机 RAW 9100；网页上传改 GDI 静默打印；记住服务端/客户端角色并开机恢复；驱动下载链接更新。</span></div>
+              <div class="log-meta"><span class="log-version">v1.0.3</span><span class="log-date">2026-12-31</span></div>
+              <div class="log-main"><span class="log-app">路引</span><span class="log-desc">新增应用内自动更新（启动静默检查、模式栏「检查更新」与新版徽标、一键下载自动替换重启，ghproxy 优先失败直连，支持标准版/Win7 版）；同步 IPP 多文档与作业优先级、网页打印 PIN 头与锁定、DNS 真实域名/DNSSEC/12 列输出、诊断 IPv6/Wi-Fi/逐跳、系统开关快照恢复；清理旧仓库痕迹，统一 GitHub。</span></div>
               <span class="log-tag">Windows</span>
             </div>
             <div class="changelog-item">
@@ -838,8 +838,8 @@
               <span class="log-tag">Windows</span>
             </div>
             <div class="changelog-item" aria-hidden="true">
-              <div class="log-meta"><span class="log-version">v1.0.2</span><span class="log-date">2026-12-29</span></div>
-              <div class="log-main"><span class="log-app">路引</span><span class="log-desc">HTTP 打印真共享改为服务端直连打印机 RAW 9100；网页上传改 GDI 静默打印；记住服务端/客户端角色并开机恢复；驱动下载链接更新。</span></div>
+              <div class="log-meta"><span class="log-version">v1.0.3</span><span class="log-date">2026-12-31</span></div>
+              <div class="log-main"><span class="log-app">路引</span><span class="log-desc">新增应用内自动更新（启动静默检查、模式栏「检查更新」与新版徽标、一键下载自动替换重启，ghproxy 优先失败直连，支持标准版/Win7 版）；同步 IPP 多文档与作业优先级、网页打印 PIN 头与锁定、DNS 真实域名/DNSSEC/12 列输出、诊断 IPv6/Wi-Fi/逐跳、系统开关快照恢复；清理旧仓库痕迹，统一 GitHub。</span></div>
               <span class="log-tag">Windows</span>
             </div>
             <div class="changelog-item" aria-hidden="true">
@@ -962,12 +962,17 @@
           </div>
           <div class="title-wrap">
             <div class="title-line"><h3>路引</h3><span class="platform win">Windows</span></div>
-            <div class="card-meta"><span class="version">v1.0.2</span><span class="sep">·</span><span>2026-12-29</span></div>
+            <div class="card-meta"><span class="version">v1.0.3</span><span class="sep">·</span><span>2026-12-31</span></div>
           </div>
         </div>
         <div class="card-log-window" tabindex="0" role="region" aria-label="路引版本更新日志，悬停或轻点可暂停">
-          <div class="card-log-track" style="--log-duration: 27s">
+          <div class="card-log-track" style="--log-duration: 30s">
             <div class="card-log-group">
+              <div class="card-log-item">
+                <div class="card-log-meta"><span class="log-version">v1.0.3</span><span class="log-date">2026-12-31</span></div>
+                <p class="card-log-desc">新增应用内自动更新：启动静默检查、模式栏「检查更新」按钮与「发现新版本」徽标、更新弹窗显示版本/说明/主线路，一键下载后自动替换并重启（支持标准版与 Win7 版，ghproxy 下载失败自动直连，zip 自动解压校验，--no-update-check 可关闭）；同步 IPP 自认证合规与多文档作业/作业优先级、RAW 私网与共享限制、网页打印 PIN 走请求头且错 5 次锁 60 秒、DNS 真实域名一致性/DNSSEC 验签/EDNS TC/P50·P95 12 列、网络诊断 IPv6/Wi-Fi/DNS 对比/逐跳、DNS 清理一条龙、系统开关快照恢复、Win7 补齐网络与文件组；清理旧仓库痕迹，统一 GitHub。</p>
+                <p class="card-log-desc">标准版 GitHub 原始直链：https://github.com/zqan/luyin-release/releases/download/luyin-1.0.3/luyin-1.0.3-windows-x64.zip ；Win7 版：https://github.com/zqan/luyin-release/releases/download/luyin-1.0.3/luyin-1.0.3-win7-x64.zip</p>
+              </div>
               <div class="card-log-item">
                 <div class="card-log-meta"><span class="log-version">v1.0.2</span><span class="log-date">2026-12-29</span></div>
                 <p class="card-log-desc">HTTP 打印真共享改为服务端直连打印机 RAW 9100；网页上传改 GDI 静默打印；记住服务端/客户端角色并开机恢复；驱动下载链接更新。</p>
@@ -982,6 +987,11 @@
               </div>
             </div>
           </div>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="https://ghproxy.io/https://github.com/zqan/luyin-release/releases/download/luyin-1.0.3/luyin-1.0.3-windows-x64.zip" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>代理直链下载</a>
+          <a class="btn soft" href="https://ghproxy.io/https://github.com/zqan/luyin-release/releases/download/luyin-1.0.3/luyin-1.0.3-win7-x64.zip" target="_blank" rel="noopener">Win7 特别版</a>
+          <a class="btn ghost" href="https://github.com/zqan/luyin-release#readme" target="_blank" rel="noopener">说明<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
         </div>
       </article>
 
