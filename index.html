@@ -544,60 +544,13 @@
     .card-meta .version { color: var(--text-2); font-weight: 600; }
     .card-meta .sep { opacity: 0.55; }
 
-    .card-log-window {
-      position: relative;
-      height: 168px;
+    .desc {
       margin: 0 0 20px;
-      overflow: hidden;
-      border-radius: 16px;
-      background: color-mix(in srgb, var(--fill) 58%, transparent);
-      border: 0.5px solid var(--line);
-      cursor: pointer;
-      outline: none;
-      -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 12px, #000 calc(100% - 12px), transparent 100%);
-      mask-image: linear-gradient(to bottom, transparent 0, #000 12px, #000 calc(100% - 12px), transparent 100%);
-    }
-    .card-log-window:focus-visible {
-      box-shadow: 0 0 0 3px color-mix(in srgb, var(--blue) 30%, transparent);
-    }
-    .card-log-track {
-      display: flex;
-      flex-direction: column;
-      will-change: transform;
-    }
-    .card-log-track.is-scrolling {
-      animation: card-log-scroll var(--log-duration, 28s) linear infinite;
-    }
-    .card-log-window:hover .card-log-track,
-    .card-log-window:focus-visible .card-log-track,
-    .card-log-window.is-paused .card-log-track { animation-play-state: paused; }
-    @keyframes card-log-scroll {
-      from { transform: translateY(0); }
-      to { transform: translateY(-50%); }
-    }
-    .card-log-group { display: flex; flex-direction: column; }
-    .card-log-item {
-      min-height: 84px;
-      display: grid;
-      grid-template-columns: 68px minmax(0, 1fr);
-      align-items: center;
-      gap: 10px;
-      padding: 12px 14px;
-      border-bottom: 0.5px solid var(--line);
-    }
-    .card-log-meta {
-      display: flex;
-      flex-direction: column;
-      gap: 1px;
-      min-width: 0;
-    }
-    .card-log-meta .log-version { font-size: 12px; }
-    .card-log-meta .log-date { font-size: 10.5px; }
-    .card-log-desc {
-      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.7;
       color: var(--text-2);
-      font-size: 12.5px;
-      line-height: 1.45;
+      text-wrap: pretty;
+      letter-spacing: 0.004em;
     }
 
     .actions {
@@ -703,16 +656,6 @@
       .card { padding: 20px; border-radius: 24px; }
       .app-icon { width: 52px; height: 52px; border-radius: 14px; }
       .app-icon svg { width: 28px; height: 28px; }
-      .card-log-window { height: 184px; margin-bottom: 18px; }
-      .card-log-item {
-        min-height: 92px;
-        grid-template-columns: 62px minmax(0, 1fr);
-        gap: 8px;
-        padding: 12px;
-      }
-      .card-log-meta .log-version { font-size: 11.5px; }
-      .card-log-meta .log-date { font-size: 10px; }
-      .card-log-desc { font-size: 12.5px; line-height: 1.45; }
       .btn { min-height: 38px; padding: 0 16px; }
       footer { margin-top: 36px; flex-direction: column; align-items: flex-start; }
     }
@@ -720,7 +663,6 @@
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
-      .card-log-track.is-scrolling { animation: none; }
     }
   </style>
 </head>
@@ -756,6 +698,11 @@
 
         <div class="changelog-window" id="changelogWindow" tabindex="0" role="region" aria-label="自动滚动的版本更新日志，悬停或轻点可暂停">
           <div class="changelog-track" id="changelogTrack">
+            <div class="changelog-item">
+              <div class="log-meta"><span class="log-version">v0.2.11</span><span class="log-date">2026-12-31</span></div>
+              <div class="log-main"><span class="log-app">观山·安卓版</span><span class="log-desc">快速换网与出口绑定优化：networkHandle 识别换 AP/重连，上游 socket 绑定当前物理承载，换网清空连接池、DNS 缓存并等待系统 DNS 最多 1.5 秒；连续切换继续自动收敛。同步补齐 NAT64 刷新、DNS 缓存与 Rust 速度/占用优化。</span></div>
+              <span class="log-tag">Android</span>
+            </div>
             <div class="changelog-item">
               <div class="log-meta"><span class="log-version">v0.2.9</span><span class="log-date">2026-12-31</span></div>
               <div class="log-main"><span class="log-app">汐影</span><span class="log-desc">双端页面记忆与返回恢复、首页/详情/直播缓存、流式聚合搜索、浅色/跟随系统主题；片头片尾/中段跳过、收藏追更、搜索列表视图、跨站自动换源、HLS 广告过滤；直播探测提速，TVBox 预设 17 条，配置导入与播放页缓存修复；Windows 安装版改 per-user 安装（无需管理员/UAC）。</span></div>
@@ -802,6 +749,11 @@
               <span class="log-tag">多端</span>
             </div>
 
+            <div class="changelog-item" aria-hidden="true">
+              <div class="log-meta"><span class="log-version">v0.2.11</span><span class="log-date">2026-12-31</span></div>
+              <div class="log-main"><span class="log-app">观山·安卓版</span><span class="log-desc">快速换网与出口绑定优化：networkHandle 识别换 AP/重连，上游 socket 绑定当前物理承载，换网清空连接池、DNS 缓存并等待系统 DNS 最多 1.5 秒；连续切换继续自动收敛。同步补齐 NAT64 刷新、DNS 缓存与 Rust 速度/占用优化。</span></div>
+              <span class="log-tag">Android</span>
+            </div>
             <div class="changelog-item" aria-hidden="true">
               <div class="log-meta"><span class="log-version">v0.2.9</span><span class="log-date">2026-12-31</span></div>
               <div class="log-main"><span class="log-app">汐影</span><span class="log-desc">双端页面记忆与返回恢复、首页/详情/直播缓存、流式聚合搜索、浅色/跟随系统主题；片头片尾/中段跳过、收藏追更、搜索列表视图、跨站自动换源、HLS 广告过滤；直播探测提速，TVBox 预设 17 条，配置导入与播放页缓存修复；Windows 安装版改 per-user 安装（无需管理员/UAC）。</span></div>
@@ -887,28 +839,7 @@
             <div class="card-meta"><span class="version">v0.2.9</span><span class="sep">·</span><span>2026-12-31</span></div>
           </div>
         </div>
-        <div class="card-log-window" tabindex="0" role="region" aria-label="汐影版本更新日志，悬停或轻点可暂停">
-          <div class="card-log-track" style="--log-duration: 34s">
-            <div class="card-log-group">
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v0.2.9</span><span class="log-date">2026-12-31</span></div>
-                <p class="card-log-desc">双端页面记忆与返回恢复，首页 DOM/详情 5 分钟/直播频道与 EPG 缓存及预取去重，首页手动刷新；新增浅色/跟随系统主题与首屏防闪烁；流式聚合搜索与进度、首页缓存 TTL+过期后台刷新+并发合并、静态资源 ETag/304；观看记录自动清理、默认片头片尾跳过、中段跳过与撤销、快捷键、同名资源同步、边界微调、试跳与进度轨道着色、收藏追更检查、搜索海报/列表视图；跨站自动换源续播、内置 HLS 广告分片过滤与开关、HLS 预缓冲优化；直播探测 96 并发/同 host 熔断/目标去重，修复刷新互斥、全失败保留旧频道等 8 类问题，直播分组排序隐藏与观看历史开关；TVBox 预设更新至 17 条，点播首页持久缓存与启动预热，配置导入恢复 vod.history_max，播放页详情缓存复用与失败重试提示、收藏状态同步写回缓存；自动更新清单切换至 GitHub Pages 升级站；Windows 安装版改 per-user 安装（%LOCALAPPDATA%\Programs\汐影，无需管理员权限/UAC）。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v0.2.8</span><span class="log-date">2026-12-30</span></div>
-                <p class="card-log-desc">macOS 深色毛玻璃界面与首次启动向导，可多选 TVBox 源；聚合搜索、书签、字幕与画面调节、下载管理、完整 EPG 与断流重连。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v0.2.7</span><span class="log-date">2026-12-24</span></div>
-                <p class="card-log-desc">HLS 分片 4 路并发预取 + 本机 LRU 磁盘缓存（默认 1GB）；多码率自动适配，线路失败或缓冲 12 秒自动换源并续播。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v0.2.0</span><span class="log-date">2026-12-21</span></div>
-                <p class="card-log-desc">首个 Windows 便携版上线，支持影视点播与电视直播基础功能。</p>
-              </div>
-            </div>
-          </div>
-        </div>
+        <p class="desc">影视点播 + 电视直播（Windows）0.2.9：macOS 风格毛玻璃界面、多选 TVBox 源与聚合搜索，支持字幕、画面调节、下载管理、EPG 与断流重连；新增浅色/跟随系统主题、流式搜索、跨站自动换源与 HLS 广告分片过滤，安装版改为用户目录安装、无需管理员权限。</p>
         <div class="actions">
           <a class="btn primary" href="https://ghproxy.io/https://github.com/zqan/xiying-release/releases/download/xiying-0.2.9/xiying-0.2.9-win64-setup.exe" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>代理直链下载</a>
           <a class="btn ghost" href="https://github.com/zqan/xiying-release#readme" target="_blank" rel="noopener">说明<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
@@ -926,28 +857,7 @@
             <div class="card-meta"><span class="version">v0.2.9</span><span class="sep">·</span><span>2026-12-31</span></div>
           </div>
         </div>
-        <div class="card-log-window" tabindex="0" role="region" aria-label="汐影·安卓版版本更新日志，悬停或轻点可暂停">
-          <div class="card-log-track" style="--log-duration: 34s">
-            <div class="card-log-group">
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v0.2.9</span><span class="log-date">2026-12-31</span></div>
-                <p class="card-log-desc">双端页面记忆与返回恢复，首页 DOM/详情 5 分钟/直播频道与 EPG 缓存及预取去重，首页手动刷新；新增浅色/跟随系统主题与首屏防闪烁；流式聚合搜索与进度、首页缓存 TTL+过期后台刷新+并发合并、静态资源 ETag/304；观看记录自动清理、默认片头片尾跳过、中段跳过与撤销、快捷键、同名资源同步、边界微调、试跳与进度轨道着色、收藏追更检查、搜索海报/列表视图；跨站自动换源续播、内置 HLS 广告分片过滤与开关、HLS 预缓冲优化；直播探测 96 并发/同 host 熔断/目标去重，修复刷新互斥、全失败保留旧频道等 8 类问题，直播分组排序隐藏与观看历史开关；TVBox 预设更新至 17 条，点播首页持久缓存与启动预热，配置导入恢复 vod.history_max，播放页详情缓存复用与失败重试提示、收藏状态同步写回缓存；自动更新清单切换至 GitHub Pages 升级站；Windows 安装版改 per-user 安装（%LOCALAPPDATA%\Programs\汐影，无需管理员权限/UAC）。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v0.2.8</span><span class="log-date">2026-12-30</span></div>
-                <p class="card-log-desc">iOS 风格三列海报、底部悬浮标签栏与抽屉向导；同步桌面版聚合搜索、书签、字幕、下载管理、直播与云端更新检测。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v0.2.7</span><span class="log-date">2026-12-24</span></div>
-                <p class="card-log-desc">HLS 分片 4 路并发预取 + LRU 磁盘缓存（默认 512MB）；多码率自动适配，线路异常自动换源并保留播放进度。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v0.2.0</span><span class="log-date">2026-12-22</span></div>
-                <p class="card-log-desc">首个安卓 arm64 版本，版本号与电脑版统一，支持影视点播与电视直播。</p>
-              </div>
-            </div>
-          </div>
-        </div>
+        <p class="desc">同内核 Android 版（arm64）0.2.9：iOS 风格三列海报、底部悬浮标签栏与抽屉向导，聚合搜索、书签、字幕、下载管理、直播与云端更新检测；新增浅色/跟随系统主题、页面记忆返回与 HLS 广告分片过滤。</p>
         <div class="actions">
           <a class="btn primary" href="https://ghproxy.io/https://github.com/zqan/xiying-release/releases/download/xiying-android-0.2.9/xiying-android-0.2.9-arm64.apk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>代理直链下载</a>
           <a class="btn ghost" href="https://github.com/zqan/xiying-release#readme" target="_blank" rel="noopener">说明<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
@@ -965,29 +875,7 @@
             <div class="card-meta"><span class="version">v1.0.3</span><span class="sep">·</span><span>2026-12-31</span></div>
           </div>
         </div>
-        <div class="card-log-window" tabindex="0" role="region" aria-label="路引版本更新日志，悬停或轻点可暂停">
-          <div class="card-log-track" style="--log-duration: 30s">
-            <div class="card-log-group">
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.3</span><span class="log-date">2026-12-31</span></div>
-                <p class="card-log-desc">新增应用内自动更新：启动静默检查、模式栏「检查更新」按钮与「发现新版本」徽标、更新弹窗显示版本/说明/主线路，一键下载后自动替换并重启（支持标准版与 Win7 版，ghproxy 下载失败自动直连，zip 自动解压校验，--no-update-check 可关闭）；同步 IPP 自认证合规与多文档作业/作业优先级、RAW 私网与共享限制、网页打印 PIN 走请求头且错 5 次锁 60 秒、DNS 真实域名一致性/DNSSEC 验签/EDNS TC/P50·P95 12 列、网络诊断 IPv6/Wi-Fi/DNS 对比/逐跳、DNS 清理一条龙、系统开关快照恢复、Win7 补齐网络与文件组；清理旧仓库痕迹，统一 GitHub。</p>
-                <p class="card-log-desc">标准版 GitHub 原始直链：https://github.com/zqan/luyin-release/releases/download/luyin-1.0.3/luyin-1.0.3-windows-x64.zip ；Win7 版：https://github.com/zqan/luyin-release/releases/download/luyin-1.0.3/luyin-1.0.3-win7-x64.zip</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.2</span><span class="log-date">2026-12-29</span></div>
-                <p class="card-log-desc">HTTP 打印真共享改为服务端直连打印机 RAW 9100；网页上传改 GDI 静默打印；记住服务端/客户端角色并开机恢复；驱动下载链接更新。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.1</span><span class="log-date">2026-12-24</span></div>
-                <p class="card-log-desc">新增快捷操作页与双列排布、局域网共享错误码大白话速查、HTTP 打印页（网页打印 / AirPrint / IPP）；Win7 特别版单独打包。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.0</span><span class="log-date">2026-12-19</span></div>
-                <p class="card-log-desc">正式定名「路引」：整合 DNS 筛选、网络诊断（含带宽与延迟膨胀测速）、局域网共享、快捷操作五个模式页。</p>
-              </div>
-            </div>
-          </div>
-        </div>
+        <p class="desc">五合一网络与系统工具：DNS 筛选、网络诊断、局域网共享、快捷操作、HTTP 打印；1.0.3 起支持应用内自动更新、一键替换并重启。</p>
         <div class="actions">
           <a class="btn primary" href="https://ghproxy.io/https://github.com/zqan/luyin-release/releases/download/luyin-1.0.3/luyin-1.0.3-windows-x64.zip" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>代理直链下载</a>
           <a class="btn soft" href="https://ghproxy.io/https://github.com/zqan/luyin-release/releases/download/luyin-1.0.3/luyin-1.0.3-win7-x64.zip" target="_blank" rel="noopener">Win7 特别版</a>
@@ -1006,32 +894,7 @@
             <div class="card-meta"><span class="version">v1.0.4</span><span class="sep">·</span><span>2026-12-31</span></div>
           </div>
         </div>
-        <div class="card-log-window" tabindex="0" role="region" aria-label="轻记版本更新日志，悬停或轻点可暂停">
-          <div class="card-log-track" style="--log-duration: 34s">
-            <div class="card-log-group">
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.4</span><span class="log-date">2026-12-31</span></div>
-                <p class="card-log-desc">新增自动更新（GitHub Pages 清单 update-qingji-win.json，ghproxy 代理下载 + SHA-256 校验）；内部右键菜单对标主流编辑器；代码高亮与按颜色显示完善：源码文件自动进入代码模式、编辑态颜色文字与行内代码上色、代码块编辑保留高亮、HTML 导出代码带语法配色；升级清单三级回退（Pages → ghproxy 代理 raw → raw 直连）。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.3</span><span class="log-date">2026-12-30</span></div>
-                <p class="card-log-desc">迁入 GitHub 私有源码库与公开成品库；安装包签名与代理直链上线，含 macOS 浅色界面与 13 批编辑器增强。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.2</span><span class="log-date">2026-12-22</span></div>
-                <p class="card-log-desc">修复新建空 txt 无法粘贴 Markdown 表格；修复编辑中文段落后插入新段闪退；含文本/代码双模式、代码折叠与连续滚动。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.1</span><span class="log-date">2026-12-17</span></div>
-                <p class="card-log-desc">新增文本模式/代码模式、行号槽、语法高亮、当前行高亮、代码折叠、自动缩进与 Tab 插入 4 空格。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.0</span><span class="log-date">2026-12-12</span></div>
-                <p class="card-log-desc">新图标与设置面板，支持 36 种常见文本扩展名勾选关联，注册进 Windows「默认应用」。</p>
-              </div>
-            </div>
-          </div>
-        </div>
+        <p class="desc">纯 Rust 自绘 Markdown 记事本：macOS 浅色界面、文本/代码双模式、语法高亮、查找替换、A4 分页、公式表格与文件关联；1.0.4 新增自动更新，并完善代码颜色与行内代码高亮。</p>
         <div class="actions">
           <a class="btn primary" href="https://ghproxy.io/https://github.com/zqan/qingji-release/releases/download/v1.0.4/Qingji-1.0.4-setup.exe" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>代理直链下载</a>
           <a class="btn ghost" href="https://github.com/zqan/qingji-release#readme" target="_blank" rel="noopener">说明<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
@@ -1049,20 +912,7 @@
             <div class="card-meta"><span class="version">v1.2.9</span><span class="sep">·</span><span>2026-12-30</span></div>
           </div>
         </div>
-        <div class="card-log-window" tabindex="0" role="region" aria-label="马车版本更新日志，悬停或轻点可暂停">
-          <div class="card-log-track" style="--log-duration: 20s">
-            <div class="card-log-group">
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.2.9</span><span class="log-date">2026-12-30</span></div>
-                <p class="card-log-desc">自动更新只走 GitHub Releases，下载优先 ghproxy 代理直链、失败回退原始直链；全新 IDM 布局与 macOS 配色，支持浅/深色跟随系统。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.2.8</span><span class="log-date">2026-12-29</span></div>
-                <p class="card-log-desc">发布主程序本体与完整便携包（含 sidecar/ffmpeg 与 Chrome/Firefox 扩展），自动更新只替换主程序；便携包附 SHA-256 校验值。</p>
-              </div>
-            </div>
-          </div>
-        </div>
+        <p class="desc">浏览器右键/点击即下，HTTP / BT / 磁力 / 流媒体全自研内核，全新 IDM 风格界面 + 完整性校验 + 磁力搜索 + 便携版；自动更新走 GitHub Releases，优先 ghproxy 代理直链。</p>
         <div class="actions">
           <a class="btn primary" href="https://ghproxy.io/https://github.com/zqan/mache-release/releases/download/mache-1.2.9/mache-1.2.9-portable.7z" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>代理直链下载</a>
           <a class="btn ghost" href="https://github.com/zqan/mache-release#readme" target="_blank" rel="noopener">说明<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
@@ -1080,36 +930,7 @@
             <div class="card-meta"><span class="version">v1.0.41</span><span class="sep">·</span><span>2026-12-31</span></div>
           </div>
         </div>
-        <div class="card-log-window" tabindex="0" role="region" aria-label="聆听·电脑版版本更新日志，悬停或轻点可暂停">
-          <div class="card-log-track" style="--log-duration: 42s">
-            <div class="card-log-group">
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.41</span><span class="log-date">2026-12-31</span></div>
-                <p class="card-log-desc">换源匹配收紧并分级处理同名不同时长；新增「公开平台」插件（四平台搜索、歌单、12 张榜单与推荐），与现有插件并发且安装/卸载后浏览页即时刷新；三音源融合改在线 URL；清理旧仓库入口统一 GitHub。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.40</span><span class="log-date">2026-12-30</span></div>
-                <p class="card-log-desc">新增 A-B 循环、睡眠定时（最后 3 秒淡出/播完当前）、0.5–2× 倍速、重复 3/5 次与听歌统计增强；跳过静音、多根目录、书签笔记、应用内标签覆盖。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.39</span><span class="log-date">2026-12-29</span></div>
-                <p class="card-log-desc">歌曲下载按音质阶梯与多轮换源重试，校验音频完整性并补齐歌词封面；搜索并发接入加密平台 X、公开平台 X 与洛雪脚本；补齐歌词 2.0、本地曲库索引、真无缝播放。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.38</span><span class="log-date">2026-12-28</span></div>
-                <p class="card-log-desc">自动更新支持 GitHub 主通道（ghproxy.io 加速）与自动回退，并校验体积与 SHA256；插件与音源下载主代理统一为 ghproxy.io。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.37</span><span class="log-date">2026-12-27</span></div>
-                <p class="card-log-desc">加密平台 3 上线，酷我/网易/QQ/酷狗/音乐库五路并发；通用加密与并发插件架构，插件声明 adapters 与 concurrency 自动接入统一并发取址池。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.36</span><span class="log-date">2026-12-27</span></div>
-                <p class="card-log-desc">发布用户级 MSI 安装包；GitHub 下载与插件、音源商店请求改多线路自动回退，优先 cfgh.ikgy.top，失败切换备用代理与直连。</p>
-              </div>
-            </div>
-          </div>
-        </div>
+        <p class="desc">聚合音乐播放器：公开平台插件支持四平台搜索/歌单/12 张榜单，插件市场与加密平台 1/2/3，统一并发取址与软件 DSP；换源分级处理同名不同时长，下载与更新走 GitHub / ghproxy。</p>
         <div class="actions">
           <a class="btn primary" href="https://ghproxy.io/https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.41/lingting-desktop-1.0.41-x64.msi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>代理直链下载</a>
           <a class="btn ghost" href="https://github.com/zqan/lingting-release#readme" target="_blank" rel="noopener">说明<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
@@ -1127,36 +948,7 @@
             <div class="card-meta"><span class="version">v1.0.42</span><span class="sep">·</span><span>2026-12-31</span></div>
           </div>
         </div>
-        <div class="card-log-window" tabindex="0" role="region" aria-label="聆听·安卓版版本更新日志，悬停或轻点可暂停">
-          <div class="card-log-track" style="--log-duration: 42s">
-            <div class="card-log-group">
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.42</span><span class="log-date">2026-12-31</span></div>
-                <p class="card-log-desc">换源匹配收紧并分级处理同名不同时长；新增「公开平台」插件（网易云/QQ音乐/酷我/酷狗搜索、歌单、12 张榜单与推荐），与现有插件并发且安装后即时刷新；安卓下载队列（2 并发/防重复/续传）；三音源融合改在线 URL；清理旧仓库入口统一 GitHub。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.41</span><span class="log-date">2026-12-30</span></div>
-                <p class="card-log-desc">同步双端 A-B 循环、睡眠定时、听歌统计增强；跳过静音、多根目录、书签笔记、应用内标签覆盖；本地曲库移动复用、歌词偏移、CUE 分轨、DSP 预设与电平表。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.40</span><span class="log-date">2026-12-29</span></div>
-                <p class="card-log-desc">歌曲下载改为应用内带请求头与断点续传下载器，按音质阶梯多轮换源并校验完整性；搜索并发接入加密平台 X、公开平台 X 与洛雪脚本；歌词 2.0 等增强。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.39</span><span class="log-date">2026-12-28</span></div>
-                <p class="card-log-desc">自动更新支持 GitHub 主通道（ghproxy.io 加速）并自动回退；插件与音源下载统一代理，保留 gh-proxy.com / wget.la / 直连回退。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.38</span><span class="log-date">2026-12-27</span></div>
-                <p class="card-log-desc">加密平台 3 上线（口令启动，五路并发），插件市场可直接安装；通用加密与并发插件架构，后续新增插件/音源无需升级主体。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.37</span><span class="log-date">2026-12-27</span></div>
-                <p class="card-log-desc">GitHub 下载与插件、音源商店请求改多线路自动回退，优先 cfgh.ikgy.top，失败依次切换备用代理与直连。</p>
-              </div>
-            </div>
-          </div>
-        </div>
+        <p class="desc">同内核 Android 版：公开平台插件、大歌单与随机队列、整首预取、MSEB / EQ / Crossfeed 与三段压缩；支持应用内下载队列（2 并发 / 防重复 / 续传）。</p>
         <div class="actions">
           <a class="btn primary" href="https://ghproxy.io/https://github.com/zqan/lingting-release/releases/download/lingting-android-1.0.42/lingting-android-1.0.42.apk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>代理直链下载</a>
           <a class="btn ghost" href="https://github.com/zqan/lingting-release#readme" target="_blank" rel="noopener">说明<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
@@ -1171,29 +963,12 @@
           </div>
           <div class="title-wrap">
             <div class="title-line"><h3>观山·安卓版</h3><span class="platform android">Android</span></div>
-            <div class="card-meta"><span class="version">v0.2.10</span><span class="sep">·</span><span>2026-12-30</span></div>
+            <div class="card-meta"><span class="version">v0.2.11</span><span class="sep">·</span><span>2026-12-31</span></div>
           </div>
         </div>
-        <div class="card-log-window" tabindex="0" role="region" aria-label="观山·安卓版版本更新日志，悬停或轻点可暂停">
-          <div class="card-log-track" style="--log-duration: 27s">
-            <div class="card-log-group">
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v0.2.10</span><span class="log-date">2026-12-30</span></div>
-                <p class="card-log-desc">IPv6 全流量管控：全流量下所有 IPv6 模式始终接管进 tun；Wi-Fi/有线与移动数据可分别选择自动/强制双栈/仅 IPv4，并按公网 IPv6 出口自动判定。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v0.2.9</span><span class="log-date">2026-12-29</span></div>
-                <p class="card-log-desc">全新 AdGuard Android 4.x 风格界面（白底浅灰 + AdGuard 绿主色，主页/防护/统计/设置四页）；动作规则引擎支持 $removeparam、$redirect、$csp 含值级例外、$headers。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v0.2.8</span><span class="log-date">2026-12-27</span></div>
-                <p class="card-log-desc">HTTPDNS 漏拦修复：域名关键词 httpdns/httpsdns/http-dns 直接判黑；全流量 NAT 层按社区 HTTPDNS 服务端 IP/CIDR 阻断 80/443/8080/8443 直连；响应按广告规则处理。</p>
-              </div>
-            </div>
-          </div>
-        </div>
+        <p class="desc">DNS 过滤 + 可选全流量接管（Android 10+）：AdGuard 4.x 风格四页界面；动作规则与 DNS 重写、元素隐藏/HTML 过滤、脚本与 JSONPath 裁剪；IPv6 全流量管控与 DNS64/NAT64、HTTP/2 / QUIC 拦截；0.2.11 优化快速换网与出口绑定。</p>
         <div class="actions">
-          <a class="btn primary" href="https://ghproxy.io/https://github.com/zqan/guanshan-release/releases/download/guanshan-android-0.2.10/guanshan-android-0.2.10.apk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>代理直链下载</a>
+          <a class="btn primary" href="https://ghproxy.io/https://github.com/zqan/guanshan-release/releases/download/guanshan-android-0.2.11/guanshan-android-0.2.11.apk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>代理直链下载</a>
           <a class="btn ghost" href="https://github.com/zqan/guanshan-release#readme" target="_blank" rel="noopener">说明<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
         </div>
       </article>
@@ -1209,32 +984,7 @@
             <div class="card-meta"><span class="version">v1.0.4</span><span class="sep">·</span><span>2026-12-31</span></div>
           </div>
         </div>
-        <div class="card-log-window" tabindex="0" role="region" aria-label="通途版本更新日志，悬停或轻点可暂停">
-          <div class="card-log-track" style="--log-duration: 27s">
-            <div class="card-log-group">
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.4</span><span class="log-date">2026-12-31</span></div>
-                <p class="card-log-desc">双端自动更新清单迁到 GitHub 升级站 zqan/xiaogongju（update-tongtu-win.json / update-tongtu-android.json），主地址走 ghproxy.io 代理 GitHub raw、失败回退 raw 直连；已安装 1.0.3 客户端通过旧清单兼容继续收到本版更新；下载校验大小与 SHA256。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.3</span><span class="log-date">2026-12-31</span></div>
-                <p class="card-log-desc">迁入 GitHub 私有源码库（zqan/tongtu-src）与公开成品库（zqan/tongtu-release）；双端新增自动更新：读取 GitHub 版本清单（ghproxy 代理 raw），下载走 ghproxy 代理直链并校验 SHA256 后安装；同步 macOS 风格 UI 重做与 Messages 风格聊天页。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.2</span><span class="log-date">2026-12-26</span></div>
-                <p class="card-log-desc">双端聊天界面统一暖米色气泡样式，文件卡片支持类型徽标、图片内联预览、打开/撤回/删除；聊天记录本地持久化、实时搜索与消息撤回，保留端到端加密。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.1</span><span class="log-date">2026-12-20</span></div>
-                <p class="card-log-desc">新增局域网加密聊天与文件传输（飞秋兼容 UDP 2425 自动发现，TCP 2426 端到端加密），支持按内网 MAC 拉黑；接收文件前可选保存位置。</p>
-              </div>
-              <div class="card-log-item">
-                <div class="card-log-meta"><span class="log-version">v1.0.0</span><span class="log-date">2026-12-18</span></div>
-                <p class="card-log-desc">首个版本：Windows 六协议原生共享（FTP/HTTP/WebDAV/S3/TFTP/DLNA），IPv4/IPv6 双栈、LocalSend 近场互传、mDNS/NBNS 发现、限速与配额；安卓端与 PXE 装机。</p>
-              </div>
-            </div>
-          </div>
-        </div>
+        <p class="desc">局域网文件共享与加密聊天：FTP/HTTP/WebDAV/S3/TFTP/DLNA + LocalSend，安卓端与 PXE 装机；1.0.4 起双端自动更新迁到 GitHub 升级站，校验大小与 SHA256 后安装。</p>
         <div class="actions">
           <a class="btn primary" href="https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.4/tongtu-1.0.4-windows-x64.exe" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>代理直链下载</a>
           <a class="btn soft" href="https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.4/tongtu-1.0.4.apk" target="_blank" rel="noopener">安卓 APK</a>
@@ -1284,27 +1034,6 @@
           }
         });
       }
-
-      const cardLogWindows = Array.from(document.querySelectorAll('.card-log-window'));
-      cardLogWindows.forEach((win) => {
-        const track = win.querySelector('.card-log-track');
-        const group = track ? track.querySelector('.card-log-group') : null;
-        if (track && group && group.children.length > 1) {
-          const clone = group.cloneNode(true);
-          clone.setAttribute('aria-hidden', 'true');
-          clone.classList.add('card-log-clone');
-          track.appendChild(clone);
-          track.classList.add('is-scrolling');
-        }
-        const toggleCardLog = () => win.classList.toggle('is-paused');
-        win.addEventListener('click', toggleCardLog);
-        win.addEventListener('keydown', (event) => {
-          if (event.key === 'Enter' || event.key === ' ') {
-            event.preventDefault();
-            toggleCardLog();
-          }
-        });
-      });
 
       const normalize = (s) => (s || '').toLowerCase().replace(/\s+/g, ' ').trim();
 
