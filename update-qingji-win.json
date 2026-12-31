@@ -1,0 +1,8 @@
+{
+  "version": "1.0.4",
+  "url": "https://ghproxy.io/https://github.com/zqan/qingji-release/releases/download/v1.0.4/Qingji-1.0.4-setup.exe",
+  "url_github": "https://github.com/zqan/qingji-release/releases/download/v1.0.4/Qingji-1.0.4-setup.exe",
+  "sha256": "14c21b565aed0d5e212124ef41ab1fff621a6e8f91076c415c70851ceb6033f0",
+  "size": 5457800,
+  "notes": "1.0.4 更新：新增自动更新（GitHub Pages 升级清单 update-qingji-win.json，ghproxy 代理下载 + SHA-256 校验后静默安装）；编辑器内部右键菜单对标主流编辑器；代码高亮与按颜色显示完善：打开常见源码/配置文件自动进入代码模式并显示行号与语法高亮，文本模式编辑时颜色文字按所选颜色显示、行内代码保持强调色、代码块编辑保留语法着色，导出 HTML 的代码块带语法配色。"
+}
