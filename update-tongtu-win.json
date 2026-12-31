@@ -1,8 +1,8 @@
 {
-  "version": "1.0.3",
-  "versionName": "1.0.3",
-  "url": "https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.3/tongtu-1.0.3-windows-x64.exe",
-  "sha256": "38520ce52dd841e11205e3f7a2f03bb4afdf6d02cb184c3717bcb57b0dbc4c8e",
-  "size": 2567168,
-  "notes": "新增桌面端自动更新：启动静默检查与右上角手动检查，下载后校验 SHA256 并自动替换重启；同步 macOS 风格界面重做。"
+  "version": "1.0.4",
+  "versionName": "1.0.4",
+  "url": "https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.4/tongtu-1.0.4-windows-x64.exe",
+  "sha256": "ad5d0288d24b31309156dbfbcb449c1f3aa9091a6f209f2679dd540a13aea0f0",
+  "size": 2567680,
+  "notes": "自动更新清单迁到 GitHub 升级站（zqan/xiaogongju），主地址走 ghproxy.io 代理 GitHub raw、失败回退 GitHub raw 直连；保持双端自动检查与 SHA256 校验。"
 }

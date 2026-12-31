@@ -797,8 +797,8 @@
               <span class="log-tag">Windows</span>
             </div>
             <div class="changelog-item">
-              <div class="log-meta"><span class="log-version">v1.0.3</span><span class="log-date">2026-12-31</span></div>
-              <div class="log-main"><span class="log-app">通途</span><span class="log-desc">迁入 GitHub 私有源码库与公开成品库；双端自动更新（GitHub 版本清单经 ghproxy 代理读取 + ghproxy 代理直链，下载校验 SHA256）；同步 macOS 风格 UI 重做与 Messages 风格聊天页。</span></div>
+              <div class="log-meta"><span class="log-version">v1.0.4</span><span class="log-date">2026-12-31</span></div>
+              <div class="log-main"><span class="log-app">通途</span><span class="log-desc">双端自动更新清单迁到 GitHub 升级站（zqan/xiaogongju），主地址走 ghproxy 代理、失败回退 GitHub raw；旧版 1.0.3 客户端兼容继续更新；下载校验 SHA256。</span></div>
               <span class="log-tag">多端</span>
             </div>
 
@@ -843,8 +843,8 @@
               <span class="log-tag">Windows</span>
             </div>
             <div class="changelog-item" aria-hidden="true">
-              <div class="log-meta"><span class="log-version">v1.0.3</span><span class="log-date">2026-12-31</span></div>
-              <div class="log-main"><span class="log-app">通途</span><span class="log-desc">迁入 GitHub 私有源码库与公开成品库；双端自动更新（GitHub 版本清单经 ghproxy 代理读取 + ghproxy 代理直链，下载校验 SHA256）；同步 macOS 风格 UI 重做与 Messages 风格聊天页。</span></div>
+              <div class="log-meta"><span class="log-version">v1.0.4</span><span class="log-date">2026-12-31</span></div>
+              <div class="log-main"><span class="log-app">通途</span><span class="log-desc">双端自动更新清单迁到 GitHub 升级站（zqan/xiaogongju），主地址走 ghproxy 代理、失败回退 GitHub raw；旧版 1.0.3 客户端兼容继续更新；下载校验 SHA256。</span></div>
               <span class="log-tag">多端</span>
             </div>
           </div>
@@ -1181,12 +1181,16 @@
           </div>
           <div class="title-wrap">
             <div class="title-line"><h3>通途</h3><span class="platform multi">多端</span></div>
-            <div class="card-meta"><span class="version">v1.0.3</span><span class="sep">·</span><span>2026-12-31</span></div>
+            <div class="card-meta"><span class="version">v1.0.4</span><span class="sep">·</span><span>2026-12-31</span></div>
           </div>
         </div>
         <div class="card-log-window" tabindex="0" role="region" aria-label="通途版本更新日志，悬停或轻点可暂停">
           <div class="card-log-track" style="--log-duration: 27s">
             <div class="card-log-group">
+              <div class="card-log-item">
+                <div class="card-log-meta"><span class="log-version">v1.0.4</span><span class="log-date">2026-12-31</span></div>
+                <p class="card-log-desc">双端自动更新清单迁到 GitHub 升级站 zqan/xiaogongju（update-tongtu-win.json / update-tongtu-android.json），主地址走 ghproxy.io 代理 GitHub raw、失败回退 raw 直连；已安装 1.0.3 客户端通过旧清单兼容继续收到本版更新；下载校验大小与 SHA256。</p>
+              </div>
               <div class="card-log-item">
                 <div class="card-log-meta"><span class="log-version">v1.0.3</span><span class="log-date">2026-12-31</span></div>
                 <p class="card-log-desc">迁入 GitHub 私有源码库（zqan/tongtu-src）与公开成品库（zqan/tongtu-release）；双端新增自动更新：读取 GitHub 成品仓版本清单（ghproxy 代理 raw），下载走 ghproxy 代理直链并校验 SHA256 后安装；Gitee 已废弃；同步 macOS 风格 UI 重做与 Messages 风格聊天页。</p>
@@ -1207,9 +1211,9 @@
           </div>
         </div>
         <div class="actions">
-          <a class="btn primary" href="https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.3/tongtu-1.0.3-windows-x64.exe" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>Windows 代理直链</a>
-          <a class="btn soft" href="https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.3/tongtu-1.0.3.apk" target="_blank" rel="noopener">安卓 APK</a>
-          <a class="btn soft" href="https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.3/tongtu-1.0.3-pxe.exe" target="_blank" rel="noopener">PXE</a>
+          <a class="btn primary" href="https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.4/tongtu-1.0.4-windows-x64.exe" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>代理直链下载</a>
+          <a class="btn soft" href="https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.4/tongtu-1.0.4.apk" target="_blank" rel="noopener">安卓 APK</a>
+          <a class="btn soft" href="https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.4/tongtu-1.0.4-pxe.exe" target="_blank" rel="noopener">PXE</a>
           <a class="btn ghost" href="https://github.com/zqan/tongtu-release#readme" target="_blank" rel="noopener">说明<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
         </div>
       </article>

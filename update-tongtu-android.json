@@ -1,10 +1,10 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.3",
-  "version": "1.0.3",
-  "url": "https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.3/tongtu-1.0.3.apk",
-  "apk": "https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.3/tongtu-1.0.3.apk",
-  "sha256": "7cca0a3d802153942356c0105f68c178e86881954aec7086ce4466a7a424ab1d",
+  "versionCode": 6,
+  "versionName": "1.0.4",
+  "version": "1.0.4",
+  "url": "https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.4/tongtu-1.0.4.apk",
+  "apk": "https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.4/tongtu-1.0.4.apk",
+  "sha256": "8872a3680d55b8b5e0b6b6c037c49e69ef7f21237144bb51698f894c907f9ca4",
   "size": 17856797,
-  "notes": "新增安卓端自动更新：启动静默检查与设备页手动检查，下载校验 SHA256 后拉起系统安装；同步 macOS 风格主题重做。"
+  "notes": "自动更新清单迁到 GitHub 升级站（zqan/xiaogongju），主地址走 ghproxy.io 代理 GitHub raw、失败回退 GitHub raw 直连；保持启动静默检查与 SHA256 校验。"
 }
