@@ -249,32 +249,37 @@
       list-style: none;
       margin: 0;
       padding: 0;
-      border-radius: 18px;
-      background: color-mix(in srgb, var(--fill) 58%, transparent);
-      border: 0.5px solid var(--line);
-      overflow: hidden;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
     }
     .repo-log-item {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
-      min-height: 44px;
-      padding: 0 18px;
-      border-bottom: 0.5px solid var(--line);
+      gap: 10px;
+      min-width: 0;
+      min-height: 42px;
+      padding: 0 14px;
+      border-radius: 12px;
+      background: color-mix(in srgb, var(--card-solid) 72%, transparent);
+      border: 0.5px solid var(--line);
     }
-    .repo-log-item:last-child { border-bottom: 0; }
     .repo-log-name {
       color: var(--text);
-      font-size: 14.5px;
+      font-size: 14px;
       font-weight: 650;
       letter-spacing: -0.01em;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
     }
     .repo-log-date {
       color: var(--text-2);
-      font-size: 13px;
+      font-size: 12.5px;
       font-variant-numeric: tabular-nums;
       white-space: nowrap;
+      flex: none;
     }
     .changelog-foot {
       position: relative;
@@ -571,7 +576,8 @@
       .changelog-top { align-items: flex-start; flex-direction: column; gap: 10px; margin-bottom: 14px; }
       .changelog-heading h1 { font-size: 31px; }
       .hero-stats { justify-content: flex-start; }
-      .repo-log-item { min-height: 42px; padding: 0 14px; }
+      .repo-log-list { grid-template-columns: 1fr; gap: 6px; }
+      .repo-log-item { min-height: 40px; padding: 0 14px; }
       .changelog-foot { font-size: 11.5px; }
       .controls { align-items: stretch; margin-bottom: 20px; }
       .search { max-width: none; flex-basis: 100%; }
@@ -616,22 +622,33 @@
             <p class="changelog-sub">各仓库最近更新时间。</p>
           </div>
           <div class="hero-stats" aria-label="仓库与日期">
-            <span class="stat-pill"><strong>7</strong> 个仓库</span>
+            <span class="stat-pill"><strong>18</strong> 个仓库</span>
             <span class="stat-pill">更新于 2026-12-31</span>
           </div>
         </div>
 
         <ul class="repo-log-list" aria-label="各仓库更新时间">
-          <li class="repo-log-item"><span class="repo-log-name">汐影</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
-          <li class="repo-log-item"><span class="repo-log-name">路引</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
-          <li class="repo-log-item"><span class="repo-log-name">轻记</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
-          <li class="repo-log-item"><span class="repo-log-name">聆听</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
-          <li class="repo-log-item"><span class="repo-log-name">观山</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
-          <li class="repo-log-item"><span class="repo-log-name">通途</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
-          <li class="repo-log-item"><span class="repo-log-name">马车</span><time class="repo-log-date" datetime="2026-12-30">2026-12-30</time></li>
+          <li class="repo-log-item" data-repo="zqan/xiaogongju"><span class="repo-log-name">小工具索引</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
+          <li class="repo-log-item" data-repo="zqan/guanshan-release"><span class="repo-log-name">观山 · 成品</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
+          <li class="repo-log-item" data-repo="zqan/guanshan"><span class="repo-log-name">观山 · 源码</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
+          <li class="repo-log-item" data-repo="zqan/lingting-src"><span class="repo-log-name">聆听 · 源码</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
+          <li class="repo-log-item" data-repo="zqan/lingting-release"><span class="repo-log-name">聆听 · 成品</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
+          <li class="repo-log-item" data-repo="zqan/luyin-release"><span class="repo-log-name">路引 · 成品</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
+          <li class="repo-log-item" data-repo="zqan/luyin"><span class="repo-log-name">路引 · 源码</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
+          <li class="repo-log-item" data-repo="zqan/qingji"><span class="repo-log-name">轻记 · 源码</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
+          <li class="repo-log-item" data-repo="zqan/qingji-release"><span class="repo-log-name">轻记 · 成品</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
+          <li class="repo-log-item" data-repo="zqan/xiying"><span class="repo-log-name">汐影 · 源码</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
+          <li class="repo-log-item" data-repo="zqan/xiying-release"><span class="repo-log-name">汐影 · 成品</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
+          <li class="repo-log-item" data-repo="zqan/tongtu-src"><span class="repo-log-name">通途 · 源码</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
+          <li class="repo-log-item" data-repo="zqan/tongtu-release"><span class="repo-log-name">通途 · 成品</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
+          <li class="repo-log-item" data-repo="zqan/mache-src"><span class="repo-log-name">马车 · 源码</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
+          <li class="repo-log-item" data-repo="zqan/mache-release"><span class="repo-log-name">马车 · 成品</span><time class="repo-log-date" datetime="2026-12-30">2026-12-30</time></li>
+          <li class="repo-log-item" data-repo="zqan/qingjing"><span class="repo-log-name">画皮 · 源码</span><time class="repo-log-date" datetime="2026-12-28">2026-12-28</time></li>
+          <li class="repo-log-item" data-repo="zqan/qingjing-release"><span class="repo-log-name">画皮 · 成品</span><time class="repo-log-date" datetime="2026-12-28">2026-12-28</time></li>
+          <li class="repo-log-item" data-repo="zqan/ces"><span class="repo-log-name">ces</span><time class="repo-log-date" datetime="2024-10-22">2024-10-22</time></li>
         </ul>
         <div class="changelog-foot">
-          <span>共 7 个仓库</span>
+          <span>共 18 个仓库</span>
           <span>按最近更新时间排序</span>
         </div>
       </div>
