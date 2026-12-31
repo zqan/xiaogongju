@@ -243,95 +243,37 @@
     }
     .stat-pill strong { color: var(--text); font-weight: 650; }
 
-    .changelog-window {
+    .repo-log-list {
       position: relative;
       z-index: 1;
-      height: 252px;
-      overflow: hidden;
+      list-style: none;
+      margin: 0;
+      padding: 0;
       border-radius: 18px;
       background: color-mix(in srgb, var(--fill) 58%, transparent);
       border: 0.5px solid var(--line);
-      cursor: pointer;
-      outline: none;
-      -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 18px, #000 calc(100% - 18px), transparent 100%);
-      mask-image: linear-gradient(to bottom, transparent 0, #000 18px, #000 calc(100% - 18px), transparent 100%);
+      overflow: hidden;
     }
-    .changelog-window:focus-visible {
-      box-shadow: 0 0 0 3px color-mix(in srgb, var(--blue) 30%, transparent);
-    }
-    .changelog-track {
+    .repo-log-item {
       display: flex;
-      flex-direction: column;
-      animation: changelog-scroll 46s linear infinite;
-      will-change: transform;
-    }
-    .changelog-window:hover .changelog-track,
-    .changelog-window:focus-visible .changelog-track,
-    .changelog-window.is-paused .changelog-track { animation-play-state: paused; }
-    @keyframes changelog-scroll {
-      from { transform: translateY(0); }
-      to { transform: translateY(-50%); }
-    }
-    .changelog-item {
-      flex: 0 0 84px;
-      display: grid;
-      grid-template-columns: 108px minmax(0, 1fr) auto;
       align-items: center;
-      gap: 14px;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 44px;
       padding: 0 18px;
       border-bottom: 0.5px solid var(--line);
     }
-    .log-meta {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-      min-width: 0;
-    }
-    .log-version {
-      color: var(--blue);
-      font-size: 13px;
-      font-weight: 700;
-      line-height: 1.3;
-      font-variant-numeric: tabular-nums;
-    }
-    .log-date {
-      color: var(--text-3);
-      font-size: 11.5px;
-      line-height: 1.35;
-      font-variant-numeric: tabular-nums;
-    }
-    .log-main {
-      min-width: 0;
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 2px;
-    }
-    .log-app {
-      flex: 0 0 auto;
+    .repo-log-item:last-child { border-bottom: 0; }
+    .repo-log-name {
       color: var(--text);
       font-size: 14.5px;
-      font-weight: 700;
+      font-weight: 650;
       letter-spacing: -0.01em;
     }
-    .log-desc {
-      min-width: 0;
+    .repo-log-date {
       color: var(--text-2);
-      font-size: 12.5px;
-      line-height: 1.42;
-      white-space: normal;
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-    .log-tag {
-      padding: 3px 9px;
-      border-radius: 999px;
-      background: var(--blue-soft);
-      color: var(--blue);
-      font-size: 11px;
-      font-weight: 600;
+      font-size: 13px;
+      font-variant-numeric: tabular-nums;
       white-space: nowrap;
     }
     .changelog-foot {
@@ -629,24 +571,7 @@
       .changelog-top { align-items: flex-start; flex-direction: column; gap: 10px; margin-bottom: 14px; }
       .changelog-heading h1 { font-size: 31px; }
       .hero-stats { justify-content: flex-start; }
-      .changelog-window { height: 270px; }
-      .changelog-item {
-        flex-basis: 90px;
-        grid-template-columns: 82px minmax(0, 1fr);
-        gap: 10px;
-        padding: 0 12px;
-      }
-      .log-main { flex-direction: column; align-items: flex-start; gap: 2px; }
-      .log-app { font-size: 14px; }
-      .log-desc {
-        white-space: normal;
-        display: -webkit-box;
-        -webkit-line-clamp: 2;
-        -webkit-box-orient: vertical;
-        font-size: 12.5px;
-        line-height: 1.4;
-      }
-      .log-tag { display: none; }
+      .repo-log-item { min-height: 42px; padding: 0 14px; }
       .changelog-foot { font-size: 11.5px; }
       .controls { align-items: stretch; margin-bottom: 20px; }
       .search { max-width: none; flex-basis: 100%; }
@@ -688,122 +613,26 @@
               <div class="eyebrow"><span class="dot"></span>持续更新中</div>
               <h1>更新日志</h1>
             </div>
-            <p class="changelog-sub">版本迭代记录，滚动查看最近更新。</p>
+            <p class="changelog-sub">各仓库最近更新时间。</p>
           </div>
-          <div class="hero-stats" aria-label="工具与日期">
-            <span class="stat-pill"><strong>9</strong> 款工具</span>
+          <div class="hero-stats" aria-label="仓库与日期">
+            <span class="stat-pill"><strong>7</strong> 个仓库</span>
             <span class="stat-pill">更新于 2026-12-31</span>
           </div>
         </div>
 
-        <div class="changelog-window" id="changelogWindow" tabindex="0" role="region" aria-label="自动滚动的版本更新日志，悬停或轻点可暂停">
-          <div class="changelog-track" id="changelogTrack">
-            <div class="changelog-item">
-              <div class="log-meta"><span class="log-version">v0.2.11</span><span class="log-date">2026-12-31</span></div>
-              <div class="log-main"><span class="log-app">观山·安卓版</span><span class="log-desc">快速换网与出口绑定优化：networkHandle 识别换 AP/重连，上游 socket 绑定当前物理承载，换网清空连接池、DNS 缓存并等待系统 DNS 最多 1.5 秒；连续切换继续自动收敛。同步补齐 NAT64 刷新、DNS 缓存与 Rust 速度/占用优化。</span></div>
-              <span class="log-tag">Android</span>
-            </div>
-            <div class="changelog-item">
-              <div class="log-meta"><span class="log-version">v0.2.9</span><span class="log-date">2026-12-31</span></div>
-              <div class="log-main"><span class="log-app">汐影</span><span class="log-desc">双端页面记忆与返回恢复、首页/详情/直播缓存、流式聚合搜索、浅色/跟随系统主题；片头片尾/中段跳过、收藏追更、搜索列表视图、跨站自动换源、HLS 广告过滤；直播探测提速，TVBox 预设 17 条，配置导入与播放页缓存修复；Windows 安装版改 per-user 安装（无需管理员/UAC）。</span></div>
-              <span class="log-tag">Windows</span>
-            </div>
-            <div class="changelog-item">
-              <div class="log-meta"><span class="log-version">v0.2.9</span><span class="log-date">2026-12-31</span></div>
-              <div class="log-main"><span class="log-app">汐影·安卓版</span><span class="log-desc">双端页面记忆与返回恢复、首页/详情/直播缓存、流式聚合搜索、浅色/跟随系统主题；片头片尾/中段跳过、收藏追更、搜索列表视图、跨站自动换源、HLS 广告过滤；直播探测提速，TVBox 预设 17 条，配置导入与播放页缓存修复。</span></div>
-              <span class="log-tag">Android</span>
-            </div>
-            <div class="changelog-item">
-              <div class="log-meta"><span class="log-version">v1.0.42</span><span class="log-date">2026-12-31</span></div>
-              <div class="log-main"><span class="log-app">聆听·安卓版</span><span class="log-desc">换源匹配收紧并分级处理同名不同时长；新增「公开平台」插件（网易云/QQ音乐/酷我/酷狗搜索、歌单、12 张榜单与推荐），与现有插件并发且安装后即时刷新；安卓下载队列（2 并发/防重复/续传）；三音源融合改在线 URL；清理旧仓库入口统一 GitHub。</span></div>
-              <span class="log-tag">Android</span>
-            </div>
-            <div class="changelog-item">
-              <div class="log-meta"><span class="log-version">v1.0.41</span><span class="log-date">2026-12-31</span></div>
-              <div class="log-main"><span class="log-app">聆听·电脑版</span><span class="log-desc">换源匹配收紧并分级处理同名不同时长；新增「公开平台」插件（四平台搜索、歌单、12 张榜单与推荐），与现有插件并发且安装/卸载后浏览页即时刷新；三音源融合改在线 URL；清理旧仓库入口统一 GitHub。</span></div>
-              <span class="log-tag">Windows</span>
-            </div>
-            <div class="changelog-item">
-              <div class="log-meta"><span class="log-version">v0.2.10</span><span class="log-date">2026-12-30</span></div>
-              <div class="log-main"><span class="log-app">观山·安卓版</span><span class="log-desc">IPv6 全流量管控：全流量下所有 IPv6 模式始终接管进 tun；Wi-Fi/有线与移动数据可分别选择自动/强制双栈/仅 IPv4，并按公网 IPv6 出口自动判定。</span></div>
-              <span class="log-tag">Android</span>
-            </div>
-            <div class="changelog-item">
-              <div class="log-meta"><span class="log-version">v1.0.4</span><span class="log-date">2026-12-31</span></div>
-              <div class="log-main"><span class="log-app">轻记</span><span class="log-desc">新增自动更新（GitHub Pages 清单 update-qingji-win.json，ghproxy 代理下载 + SHA-256 校验）；内部右键菜单对标主流编辑器；代码高亮与按颜色显示完善：源码文件自动进入代码模式、编辑态颜色文字与行内代码上色、代码块编辑保留高亮、HTML 导出代码带语法配色；升级清单三级回退（Pages → ghproxy 代理 raw → raw 直连）。</span></div>
-              <span class="log-tag">Windows</span>
-            </div>
-            <div class="changelog-item">
-              <div class="log-meta"><span class="log-version">v1.2.9</span><span class="log-date">2026-12-30</span></div>
-              <div class="log-main"><span class="log-app">马车</span><span class="log-desc">自动更新只走 GitHub Releases，下载优先 ghproxy 代理直链、失败回退原始直链；全新 IDM 布局与 macOS 配色，支持浅/深色跟随系统。</span></div>
-              <span class="log-tag">Windows</span>
-            </div>
-            <div class="changelog-item">
-              <div class="log-meta"><span class="log-version">v1.0.3</span><span class="log-date">2026-12-31</span></div>
-              <div class="log-main"><span class="log-app">路引</span><span class="log-desc">新增应用内自动更新（启动静默检查、模式栏「检查更新」与新版徽标、一键下载自动替换重启，ghproxy 优先失败直连，支持标准版/Win7 版）；同步 IPP 多文档与作业优先级、网页打印 PIN 头与锁定、DNS 真实域名/DNSSEC/12 列输出、诊断 IPv6/Wi-Fi/逐跳、系统开关快照恢复；清理旧仓库痕迹，统一 GitHub。</span></div>
-              <span class="log-tag">Windows</span>
-            </div>
-            <div class="changelog-item">
-              <div class="log-meta"><span class="log-version">v1.0.4</span><span class="log-date">2026-12-31</span></div>
-              <div class="log-main"><span class="log-app">通途</span><span class="log-desc">双端自动更新清单迁到 GitHub 升级站（zqan/xiaogongju），主地址走 ghproxy 代理、失败回退 GitHub raw；旧版 1.0.3 客户端兼容继续更新；下载校验 SHA256。</span></div>
-              <span class="log-tag">多端</span>
-            </div>
-
-            <div class="changelog-item" aria-hidden="true">
-              <div class="log-meta"><span class="log-version">v0.2.11</span><span class="log-date">2026-12-31</span></div>
-              <div class="log-main"><span class="log-app">观山·安卓版</span><span class="log-desc">快速换网与出口绑定优化：networkHandle 识别换 AP/重连，上游 socket 绑定当前物理承载，换网清空连接池、DNS 缓存并等待系统 DNS 最多 1.5 秒；连续切换继续自动收敛。同步补齐 NAT64 刷新、DNS 缓存与 Rust 速度/占用优化。</span></div>
-              <span class="log-tag">Android</span>
-            </div>
-            <div class="changelog-item" aria-hidden="true">
-              <div class="log-meta"><span class="log-version">v0.2.9</span><span class="log-date">2026-12-31</span></div>
-              <div class="log-main"><span class="log-app">汐影</span><span class="log-desc">双端页面记忆与返回恢复、首页/详情/直播缓存、流式聚合搜索、浅色/跟随系统主题；片头片尾/中段跳过、收藏追更、搜索列表视图、跨站自动换源、HLS 广告过滤；直播探测提速，TVBox 预设 17 条，配置导入与播放页缓存修复；Windows 安装版改 per-user 安装（无需管理员/UAC）。</span></div>
-              <span class="log-tag">Windows</span>
-            </div>
-            <div class="changelog-item" aria-hidden="true">
-              <div class="log-meta"><span class="log-version">v0.2.9</span><span class="log-date">2026-12-31</span></div>
-              <div class="log-main"><span class="log-app">汐影·安卓版</span><span class="log-desc">双端页面记忆与返回恢复、首页/详情/直播缓存、流式聚合搜索、浅色/跟随系统主题；片头片尾/中段跳过、收藏追更、搜索列表视图、跨站自动换源、HLS 广告过滤；直播探测提速，TVBox 预设 17 条，配置导入与播放页缓存修复。</span></div>
-              <span class="log-tag">Android</span>
-            </div>
-            <div class="changelog-item" aria-hidden="true">
-              <div class="log-meta"><span class="log-version">v1.0.42</span><span class="log-date">2026-12-31</span></div>
-              <div class="log-main"><span class="log-app">聆听·安卓版</span><span class="log-desc">换源匹配收紧并分级处理同名不同时长；新增「公开平台」插件（网易云/QQ音乐/酷我/酷狗搜索、歌单、12 张榜单与推荐），与现有插件并发且安装后即时刷新；安卓下载队列（2 并发/防重复/续传）；三音源融合改在线 URL；清理旧仓库入口统一 GitHub。</span></div>
-              <span class="log-tag">Android</span>
-            </div>
-            <div class="changelog-item" aria-hidden="true">
-              <div class="log-meta"><span class="log-version">v1.0.41</span><span class="log-date">2026-12-31</span></div>
-              <div class="log-main"><span class="log-app">聆听·电脑版</span><span class="log-desc">换源匹配收紧并分级处理同名不同时长；新增「公开平台」插件（四平台搜索、歌单、12 张榜单与推荐），与现有插件并发且安装/卸载后浏览页即时刷新；三音源融合改在线 URL；清理旧仓库入口统一 GitHub。</span></div>
-              <span class="log-tag">Windows</span>
-            </div>
-            <div class="changelog-item" aria-hidden="true">
-              <div class="log-meta"><span class="log-version">v0.2.10</span><span class="log-date">2026-12-30</span></div>
-              <div class="log-main"><span class="log-app">观山·安卓版</span><span class="log-desc">IPv6 全流量管控：全流量下所有 IPv6 模式始终接管进 tun；Wi-Fi/有线与移动数据可分别选择自动/强制双栈/仅 IPv4，并按公网 IPv6 出口自动判定。</span></div>
-              <span class="log-tag">Android</span>
-            </div>
-            <div class="changelog-item" aria-hidden="true">
-              <div class="log-meta"><span class="log-version">v1.0.4</span><span class="log-date">2026-12-31</span></div>
-              <div class="log-main"><span class="log-app">轻记</span><span class="log-desc">新增自动更新（GitHub Pages 清单 update-qingji-win.json，ghproxy 代理下载 + SHA-256 校验）；内部右键菜单对标主流编辑器；代码高亮与按颜色显示完善：源码文件自动进入代码模式、编辑态颜色文字与行内代码上色、代码块编辑保留高亮、HTML 导出代码带语法配色；升级清单三级回退（Pages → ghproxy 代理 raw → raw 直连）。</span></div>
-              <span class="log-tag">Windows</span>
-            </div>
-            <div class="changelog-item" aria-hidden="true">
-              <div class="log-meta"><span class="log-version">v1.2.9</span><span class="log-date">2026-12-30</span></div>
-              <div class="log-main"><span class="log-app">马车</span><span class="log-desc">自动更新只走 GitHub Releases，下载优先 ghproxy 代理直链、失败回退原始直链；全新 IDM 布局与 macOS 配色，支持浅/深色跟随系统。</span></div>
-              <span class="log-tag">Windows</span>
-            </div>
-            <div class="changelog-item" aria-hidden="true">
-              <div class="log-meta"><span class="log-version">v1.0.3</span><span class="log-date">2026-12-31</span></div>
-              <div class="log-main"><span class="log-app">路引</span><span class="log-desc">新增应用内自动更新（启动静默检查、模式栏「检查更新」与新版徽标、一键下载自动替换重启，ghproxy 优先失败直连，支持标准版/Win7 版）；同步 IPP 多文档与作业优先级、网页打印 PIN 头与锁定、DNS 真实域名/DNSSEC/12 列输出、诊断 IPv6/Wi-Fi/逐跳、系统开关快照恢复；清理旧仓库痕迹，统一 GitHub。</span></div>
-              <span class="log-tag">Windows</span>
-            </div>
-            <div class="changelog-item" aria-hidden="true">
-              <div class="log-meta"><span class="log-version">v1.0.4</span><span class="log-date">2026-12-31</span></div>
-              <div class="log-main"><span class="log-app">通途</span><span class="log-desc">双端自动更新清单迁到 GitHub 升级站（zqan/xiaogongju），主地址走 ghproxy 代理、失败回退 GitHub raw；旧版 1.0.3 客户端兼容继续更新；下载校验 SHA256。</span></div>
-              <span class="log-tag">多端</span>
-            </div>
-          </div>
-        </div>
+        <ul class="repo-log-list" aria-label="各仓库更新时间">
+          <li class="repo-log-item"><span class="repo-log-name">汐影</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
+          <li class="repo-log-item"><span class="repo-log-name">路引</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
+          <li class="repo-log-item"><span class="repo-log-name">轻记</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
+          <li class="repo-log-item"><span class="repo-log-name">聆听</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
+          <li class="repo-log-item"><span class="repo-log-name">观山</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
+          <li class="repo-log-item"><span class="repo-log-name">通途</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
+          <li class="repo-log-item"><span class="repo-log-name">马车</span><time class="repo-log-date" datetime="2026-12-30">2026-12-30</time></li>
+        </ul>
         <div class="changelog-foot">
-          <span>共 9 条最新版本记录</span>
-          <span>悬停或轻点日志可暂停 / 继续滚动</span>
+          <span>共 7 个仓库</span>
+          <span>按最近更新时间排序</span>
         </div>
       </div>
     </section>
@@ -1021,19 +850,7 @@
       const resultCount = document.getElementById('resultCount');
       const emptyState = document.getElementById('emptyState');
       const resetAll = document.getElementById('resetAll');
-      const changelogWindow = document.getElementById('changelogWindow');
       let activeFilter = 'all';
-
-      if (changelogWindow) {
-        const toggleChangelog = () => changelogWindow.classList.toggle('is-paused');
-        changelogWindow.addEventListener('click', toggleChangelog);
-        changelogWindow.addEventListener('keydown', (event) => {
-          if (event.key === 'Enter' || event.key === ' ') {
-            event.preventDefault();
-            toggleChangelog();
-          }
-        });
-      }
 
       const normalize = (s) => (s || '').toLowerCase().replace(/\s+/g, ' ').trim();
 
