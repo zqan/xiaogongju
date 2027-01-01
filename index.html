@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>小工具 · 工具索引</title>
-  <meta name="description" content="精选自用小工具索引：汐影、路引、轻记、马车、聆听、观山、通途。">
+  <meta name="description" content="精选自用小工具索引：浮光、汐影、路引、轻记、马车、聆听、观山、通途。">
   <meta name="version" content="0.0.1">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
@@ -454,6 +454,7 @@
     .icon-mache { background: linear-gradient(145deg, #64D2FF, #0A84FF 54%, #3634F0); }
     .icon-guanshan { background: linear-gradient(145deg, #30D158, #00C7BE 60%, #1D8A8A); }
     .icon-tongtu { background: linear-gradient(145deg, #BF5AF2, #7D5CFF 54%, #5E5CE6); }
+    .icon-fuguang { background: linear-gradient(145deg, #FFD60A, #FF9F0A 52%, #FF453A); }
 
     .title-wrap { min-width: 0; flex: 1; }
     .title-line { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
@@ -622,12 +623,13 @@
             <p class="changelog-sub">各仓库最近更新时间。</p>
           </div>
           <div class="hero-stats" aria-label="仓库与日期">
-            <span class="stat-pill"><strong>7</strong> 个仓库</span>
-            <span class="stat-pill">更新于 2026-12-31</span>
+            <span class="stat-pill"><strong>8</strong> 个仓库</span>
+            <span class="stat-pill">更新于 2027-01-01</span>
           </div>
         </div>
 
         <ul class="repo-log-list" aria-label="各仓库更新时间">
+          <li class="repo-log-item"><span class="repo-log-name">浮光</span><time class="repo-log-date" datetime="2027-01-01">2027-01-01</time></li>
           <li class="repo-log-item"><span class="repo-log-name">汐影</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
           <li class="repo-log-item"><span class="repo-log-name">路引</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
           <li class="repo-log-item"><span class="repo-log-name">轻记</span><time class="repo-log-date" datetime="2026-12-31">2026-12-31</time></li>
@@ -637,7 +639,7 @@
           <li class="repo-log-item"><span class="repo-log-name">马车</span><time class="repo-log-date" datetime="2026-12-30">2026-12-30</time></li>
         </ul>
         <div class="changelog-foot">
-          <span>共 7 个仓库</span>
+          <span>共 8 个仓库</span>
           <span>按最近更新时间排序</span>
         </div>
       </div>
@@ -659,10 +661,46 @@
 
     <div class="section-head">
       <h2>工具索引</h2>
-      <span class="count" id="resultCount">共 9 款</span>
+      <span class="count" id="resultCount">共 11 款</span>
     </div>
 
     <section class="grid" id="grid" aria-live="polite">
+      <!-- 浮光 -->
+      <article class="card" data-platform="win" data-search="浮光 短剧 短视频 多方源 红果 西饭 河马 七猫 星芽 福利 自动换源 弹幕 云同步 离线下载 手机模式 Windows">
+        <div class="card-head">
+          <div class="app-icon icon-fuguang" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="15"/><path d="M21 17.5l10 6.5-10 6.5z" fill="currentColor" stroke="none"/><path d="M24 5v4M24 39v4M5 24h4M39 24h4"/></svg>
+          </div>
+          <div class="title-wrap">
+            <div class="title-line"><h3>浮光</h3><span class="platform win">Windows</span></div>
+            <div class="card-meta"><span class="version">v0.0.1</span><span class="sep">·</span><span>2027-01-01</span></div>
+          </div>
+        </div>
+        <p class="desc">双端短剧 / 短视频客户端 0.0.1（Windows x64 安装版，随包附带 ffmpeg）：聚合红果、西饭、河马、七猫、星芽、福利六站源，首页「全部」五源混合个性化推荐；支持自动换源、红果扫码登录云同步、弹幕、离线下载、自动预缓存下一集、离开播放页自动清理缓存与退出清理 WebView 缓存；播放页新增 9:16 手机模式满屏播放、退到后台自动暂停；福利密码验证兼容中文输入法、福利播放记录隐藏且已看剧集变色；用户级安装无需管理员权限。</p>
+        <div class="actions">
+          <a class="btn primary" href="https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.1-win-x64/fuguang-v0.0.1-win-x64-setup.exe" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>代理直链下载</a>
+          <a class="btn ghost" href="https://github.com/zqan/fuguang-release#readme" target="_blank" rel="noopener">说明<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+
+      <!-- 浮光·安卓版 -->
+      <article class="card" data-platform="android" data-search="浮光 安卓版 Android arm64 短剧 短视频 多方源 红果 西饭 河马 七猫 星芽 福利 自动换源 弹幕 云同步 离线下载 手机模式 沉浸式全屏">
+        <div class="card-head">
+          <div class="app-icon icon-fuguang" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="15"/><path d="M21 17.5l10 6.5-10 6.5z" fill="currentColor" stroke="none"/><path d="M24 5v4M24 39v4M5 24h4M39 24h4"/></svg>
+          </div>
+          <div class="title-wrap">
+            <div class="title-line"><h3>浮光·安卓版</h3><span class="platform android">Android</span></div>
+            <div class="card-meta"><span class="version">v0.0.1</span><span class="sep">·</span><span>2027-01-01</span></div>
+          </div>
+        </div>
+        <p class="desc">同内核 Android arm64 版 0.0.1（包名 dev.zqan.fuguang，Android 7.0+）：六站源聚合与首页五源混合推荐、失败自动换源、红果扫码登录云同步与弹幕、离线下载与自动预缓存下一集；播放页手机模式沉浸式全屏隐藏系统栏、系统返回键整体返回继续播放，切集不逐集累加历史；退到后台自动暂停播放；福利密码框兼容中文输入法、福利记录隐藏且福利页已看变色；列表滑到底自动加载。</p>
+        <div class="actions">
+          <a class="btn primary" href="https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.1-android-arm64/fuguang-v0.0.1-android-arm64.apk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>代理直链下载</a>
+          <a class="btn ghost" href="https://github.com/zqan/fuguang-release#readme" target="_blank" rel="noopener">说明<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+
       <!-- 汐影 -->
       <article class="card" data-platform="win" data-search="汐影 影视点播 电视直播 Windows 毛玻璃 TVBox 聚合搜索 字幕 画中画 HLS 下载管理 EPG">
         <div class="card-head">
