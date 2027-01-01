@@ -1,8 +1,8 @@
 {
-  "version": "1.0.4",
-  "versionName": "1.0.4",
-  "url": "https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.4/tongtu-1.0.4-windows-x64.exe",
-  "sha256": "ad5d0288d24b31309156dbfbcb449c1f3aa9091a6f209f2679dd540a13aea0f0",
-  "size": 2567680,
-  "notes": "自动更新清单迁到 GitHub 升级站（zqan/xiaogongju），主地址走 ghproxy.io 代理 GitHub raw、失败回退 GitHub raw 直连；保持双端自动检查与 SHA256 校验。"
+  "version": "1.0.5",
+  "versionName": "1.0.5",
+  "url": "https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.5/tongtu-1.0.5-windows-x64.exe",
+  "sha256": "8800840163ef16f70f5282ef3f5039466a5d1a2fd3c833cb5fb58b95b6df6bf2",
+  "size": 2568704,
+  "notes": "修复点击「共享目录」「浏览…」导致程序卡死；默认共享目录改为程序运行目录并屏蔽内部配置文件，浏览或手工修改后立即保存；自动更新走 GitHub 升级站并校验大小与 SHA256。"
 }

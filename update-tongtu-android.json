@@ -1,10 +1,10 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.4",
-  "version": "1.0.4",
-  "url": "https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.4/tongtu-1.0.4.apk",
-  "apk": "https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.4/tongtu-1.0.4.apk",
-  "sha256": "8872a3680d55b8b5e0b6b6c037c49e69ef7f21237144bb51698f894c907f9ca4",
-  "size": 17856797,
-  "notes": "自动更新清单迁到 GitHub 升级站（zqan/xiaogongju），主地址走 ghproxy.io 代理 GitHub raw、失败回退 GitHub raw 直连；保持启动静默检查与 SHA256 校验。"
+  "versionCode": 7,
+  "versionName": "1.0.5",
+  "version": "1.0.5",
+  "url": "https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.5/tongtu-1.0.5.apk",
+  "apk": "https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.5/tongtu-1.0.5.apk",
+  "sha256": "070271fa850d744650872467043088c4c4f7acbd3d79b7c981862a753492b49e",
+  "size": 17889601,
+  "notes": "新增 PDF/Office 内置预览；本机服务支持独立共享目录选择；支持「所有文件访问」后直接共享 Download 或内部存储；自动更新走 GitHub 升级站并校验大小与 SHA256。"
 }
