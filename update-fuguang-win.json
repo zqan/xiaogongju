@@ -1,12 +1,12 @@
 {
-  "version": "0.0.4",
-  "url": "https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.4-win-x64/fuguang-v0.0.4-win-x64-setup.exe",
-  "url_github": "https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.4-win-x64/fuguang-v0.0.4-win-x64-setup.exe",
-  "sha256": "6787e78aea3bf2b151ca31956a97fc499dc0fcdf17c60d04523bdf17e939e2ba",
-  "size": 36849263,
-  "portable_url": "https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.4-win-x64/fuguang-v0.0.4-win-x64.exe",
-  "portable_url_github": "https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.4-win-x64/fuguang-v0.0.4-win-x64.exe",
-  "portable_sha256": "3f128e0ad5ac951429c416bbb55b013a3ebeb1debb0a47a8a46df96a3d9fc94f",
-  "portable_size": 21533184,
-  "notes": "浮光 Windows 更新：新增双端自动更新，启动静默检查并按提示一键下载安装；安装版自动静默升级并重启，单文件版自替换重启；「我的」页新增更新卡片与进度显示。"
+  "version": "0.0.5",
+  "url": "https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.5-win-x64/fuguang-v0.0.5-win-x64-setup.exe",
+  "url_github": "https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.5-win-x64/fuguang-v0.0.5-win-x64-setup.exe",
+  "sha256": "88991f4a7312875ea7c107476af27e7daf5afb868f5d8f790b31d32de486eaa2",
+  "size": 36853675,
+  "portable_url": "https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.5-win-x64/fuguang-v0.0.5-win-x64.exe",
+  "portable_url_github": "https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.5-win-x64/fuguang-v0.0.5-win-x64.exe",
+  "portable_sha256": "3042c3ec6f73d74db4af38e548d02fdb06d9c41009444aacd33a0e84c5689f75",
+  "portable_size": 21542912,
+  "notes": "浮光 Windows 更新：修复 B站播放卡顿，播放地址优先官方 CDN，媒体代理复用连接并增大缓冲，减少暂停缓冲。"
 }

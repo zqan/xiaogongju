@@ -1,11 +1,11 @@
 {
-  "version": "0.0.3",
-  "versionName": "0.0.3",
-  "versionCode": 3,
-  "url": "https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.3-android-arm64/fuguang-v0.0.3-android-arm64.apk",
-  "apk": "https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.3-android-arm64/fuguang-v0.0.3-android-arm64.apk",
-  "url_github": "https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.3-android-arm64/fuguang-v0.0.3-android-arm64.apk",
-  "sha256": "1f44cc2d069a87c036de72358fb907140c98fdaeb2d4f6bfcef9c2226c4b4b16",
-  "size": 23705784,
-  "notes": "浮光 Android 更新：新增自动更新，启动静默检查、下载校验 SHA-256 后调系统安装界面安装；「我的」页新增更新卡片与进度显示。"
+  "version": "0.0.4",
+  "versionName": "0.0.4",
+  "versionCode": 4,
+  "url": "https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.4-android-arm64/fuguang-v0.0.4-android-arm64.apk",
+  "apk": "https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.4-android-arm64/fuguang-v0.0.4-android-arm64.apk",
+  "url_github": "https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.4-android-arm64/fuguang-v0.0.4-android-arm64.apk",
+  "sha256": "b2b8734df8f40304755ac95b910d2833c441d710c2ef9709785c92d67d87a17e",
+  "size": 23713976,
+  "notes": "浮光 Android 更新：修复 B站播放卡顿，播放地址优先官方 CDN，媒体代理复用连接并增大缓冲，减少暂停缓冲。"
 }
