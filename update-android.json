@@ -1,7 +1,7 @@
 {
-  "version": "0.2.10",
-  "url": "https://ghproxy.io/https://github.com/zqan/xiying-release/releases/download/xiying-android-0.2.10/xiying-android-0.2.10-arm64.apk",
-  "sha256": "33028a4ab4d7030673257d6eb251ba8e68685c8370b931cacabc6bea382260fb",
-  "size": 32069814,
-  "notes": "0.2.10 更新：修复导入仅含不支持爬虫站点的 TVBox 配置时误报成功，并拦截回环直播地址；新增 TVBox 规则型爬虫 csp_XBPQ、csp_XYQHiker/csp_XYQ* 与原生 csp_Bili* 哔哩哔哩支持；新增 JS 站点兼容层（QuickJS，支持 drpy2 规则、单文件/dual ES 模块、catvod 模块、pdfh/pdfa 与 spider://play）；JS 与规则爬虫的播放请求头透传至上游及 HLS 子分片；接入 TVBox parses[] 外部解析接口并在代理端并发解析；抽象统一片源接口 VodProvider（Bili/Js/Xbpq/Xyq/Cms 统一分派，后续新增片源只需实现接口并注册）；设置页同步 TVBox 支持范围说明，仍跳过需自定义 JAR/DEX 的爬虫并提示。Android arm64，versionCode 2012。"
+  "version": "0.2.11",
+  "url": "https://ghproxy.io/https://github.com/zqan/xiying-release/releases/download/xiying-android-0.2.11/xiying-android-0.2.11-arm64.apk",
+  "sha256": "c9667c219e5e460904fb4f590ee7f9aac20fcbb2be772d7364326ef28a24e42f",
+  "size": 32254134,
+  "notes": "0.2.11 更新：首次启动向导与设置页恢复 17 个 TVBox 预设源（13 条社区源 + 4 条 GitHub 聚合源）；继续支持苹果 CMS、规则爬虫 csp_XBPQ / csp_XYQHiker / csp_XYQ*、原生 csp_Bili*、JS 站点兼容层（QuickJS，drpy2 / 单文件 / dual / catvod）与 parses[] 外部解析，统一片源接口并播放请求头透传；新增兼容 Android 4.4+ 的独立「汐影 TV」客户端（另见 TV 版）。Android arm64，versionCode 2013。"
 }
