@@ -1,12 +1,12 @@
 {
-  "version": "0.0.5",
-  "url": "https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.5-win-x64/fuguang-v0.0.5-win-x64-setup.exe",
-  "url_github": "https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.5-win-x64/fuguang-v0.0.5-win-x64-setup.exe",
-  "sha256": "88991f4a7312875ea7c107476af27e7daf5afb868f5d8f790b31d32de486eaa2",
-  "size": 36853675,
-  "portable_url": "https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.5-win-x64/fuguang-v0.0.5-win-x64.exe",
-  "portable_url_github": "https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.5-win-x64/fuguang-v0.0.5-win-x64.exe",
-  "portable_sha256": "3042c3ec6f73d74db4af38e548d02fdb06d9c41009444aacd33a0e84c5689f75",
-  "portable_size": 21542912,
-  "notes": "浮光 Windows 更新：修复 B站播放卡顿，播放地址优先官方 CDN，媒体代理复用连接并增大缓冲，减少暂停缓冲。"
+  "version": "0.0.6",
+  "url": "https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.6-win-x64/fuguang-v0.0.6-win-x64-setup.exe",
+  "url_github": "https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.6-win-x64/fuguang-v0.0.6-win-x64-setup.exe",
+  "sha256": "28451a7d19a64e29c4c9c3e6933197f6182a5ab375ea3f4561b53e8e971c055b",
+  "size": 36854662,
+  "portable_url": "https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.6-win-x64/fuguang-v0.0.6-win-x64.exe",
+  "portable_url_github": "https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.6-win-x64/fuguang-v0.0.6-win-x64.exe",
+  "portable_sha256": "75ee68187263c960742d2c1175a2953e2fd49dbf7c8003ac61541b614fb7f36d",
+  "portable_size": 21545472,
+  "notes": "浮光 Windows 更新：修复本机观看记录断点续播，打开记录自动从上次位置继续播放，进度以 mm:ss 显示。"
 }
