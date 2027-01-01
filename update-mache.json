@@ -1,8 +1,8 @@
 {
-  "version": "1.2.10",
-  "url": "https://ghproxy.io/https://github.com/zqan/mache-release/releases/download/mache-1.2.10/mache-1.2.10.exe",
-  "url_github": "https://github.com/zqan/mache-release/releases/download/mache-1.2.10/mache-1.2.10.exe",
-  "sha256": "a0368f1b76c5119e2a6b828192c01d89253ecb214b2c4b0faba2c18006b9a038",
-  "size": 15887872,
-  "notes": "1.2.10 更新：自动更新只走 GitHub Releases（只读 mache- 前缀 tag，按版本取最高，资产精确匹配 mache-<版本>.exe），下载优先 ghproxy.io 代理直链、失败回退 GitHub 原始直链；浏览器扩展下载接管补全无后缀下载地址识别，支持从 item.filename、response-content-disposition 等查询参数与 MIME 兜底提取后缀，修复 GitHub release-assets.githubusercontent.com 等链接漏接管。"
+  "version": "1.2.11",
+  "url": "https://ghproxy.io/https://github.com/zqan/mache-release/releases/download/mache-1.2.11/mache-1.2.11.exe",
+  "url_github": "https://github.com/zqan/mache-release/releases/download/mache-1.2.11/mache-1.2.11.exe",
+  "sha256": "7c268f9f53abf5f68f5c297ab394507d2617ea23394358bfe527a088bad5e084",
+  "size": 15892992,
+  "notes": "1.2.11 更新：文件类型列表外的文件类型不再拦截，未知扩展名可正常下载并自动落到兜底分类「其他」；带明确文件后缀的 JSON/XML 等数据响应不再被当成网页/接口拦截，同时继续拦截 HTML 登录页/错误页与 404/410。"
 }
