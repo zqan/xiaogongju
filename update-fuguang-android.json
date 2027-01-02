@@ -1,11 +1,11 @@
 {
-  "version": "0.0.6",
-  "versionName": "0.0.6",
-  "versionCode": 6,
-  "url": "https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.6-android-arm64/fuguang-v0.0.6-android-arm64.apk",
-  "apk": "https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.6-android-arm64/fuguang-v0.0.6-android-arm64.apk",
-  "url_github": "https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.6-android-arm64/fuguang-v0.0.6-android-arm64.apk",
-  "sha256": "c25ee212919f8a0e78ab72b7c7d2bd8d7d44ee5d558a6efcb637495038bffccc",
-  "size": 23169208,
-  "notes": "浮光 Android 0.0.6：新增番茄短剧、番茄畅听（12 站源）与播放页联合推荐；修复红果手机登录滑块获取异常与番茄短剧详情偶发空响应；登录态原子持久化加固；顶部站源菜单固定、手机全屏上下滑切集。"
+  "version": "0.0.7",
+  "versionName": "0.0.7",
+  "versionCode": 7,
+  "url": "https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.7-android-arm64/fuguang-v0.0.7-android-arm64.apk",
+  "apk": "https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.7-android-arm64/fuguang-v0.0.7-android-arm64.apk",
+  "url_github": "https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.7-android-arm64/fuguang-v0.0.7-android-arm64.apk",
+  "sha256": "672a88bd8dc37e411f213707d54d08e7e4c2b851b7ff61cced3168a91bebf33a",
+  "size": 23177400,
+  "notes": "浮光 Android 0.0.7：播放页手机模式新增左旋 90° / 右旋 90° 两枚按钮（0/90/180/270° 循环），横屏自动进入无系统栏真全屏，退出恢复系统默认方向与正常布局；保留自动更新、12 站源、联合推荐、登录持久化与离线下载。"
 }
