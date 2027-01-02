@@ -1,7 +1,7 @@
 {
-  "version": "0.2.11",
-  "url": "https://ghproxy.io/https://github.com/zqan/xiying-release/releases/download/xiying-0.2.11/xiying-0.2.11-win64-setup.exe",
-  "sha256": "63d07dbc5f995f01e5dcbbfbdd393ef1c27c5a1df5faffb75a9b8ef31c86c271",
-  "size": 9248323,
-  "notes": "0.2.11 更新：首次启动向导与设置页恢复 17 个 TVBox 预设源（13 条社区源 + 4 条 GitHub 聚合源）；继续支持苹果 CMS、规则爬虫 csp_XBPQ / csp_XYQHiker / csp_XYQ*、原生 csp_Bili*、JS 站点兼容层（QuickJS，drpy2 / 单文件 / dual / catvod）与 parses[] 外部解析，统一片源接口并播放请求头透传；新增兼容 Android 4.4+ 的独立「汐影 TV」客户端（另见 TV 版）；Windows 仍为 per-user 当前用户安装，无需管理员权限。"
+  "version": "0.2.13",
+  "url": "https://ghproxy.io/https://github.com/zqan/xiying-release/releases/download/xiying-0.2.13/xiying-0.2.13-win64-setup.exe",
+  "sha256": "e8c474ff4480cc360e98883a98bcfdd8d732ab41049aaf1b3da42f924d51e4b0",
+  "size": 9345457,
+  "notes": "0.2.13 更新：新增直播巡检与探活体系——设置页可立即巡检并配置巡检计划（关闭/每天/按间隔）、时间、间隔、连续失败阈值、HTTP 代理与金丝雀、是否自动清理及源健康列表；直连失败且代理金丝雀通过才回退，记录可用/未知/失败、延迟、通道与错误，识别 m3u8/HTML/文本/JSON/XML 错误页；默认只标记排序不自动删除，连续达到阈值才清理，自定义源全灭清空并停用但保留配置、内置源全灭保留列表；定时巡检与自动清理默认关闭，设置保存在本机。继续支持 17 个 TVBox 预设源、统一 VodProvider 片源接口（苹果 CMS、规则爬虫、B 站、JS 站点与 parses[] 外部解析）、macOS 风格界面、聚合搜索、字幕、下载管理与断流重连；Windows per-user 安装无需管理员权限。"
 }

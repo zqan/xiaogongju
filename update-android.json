@@ -1,7 +1,7 @@
 {
-  "version": "0.2.11",
-  "url": "https://ghproxy.io/https://github.com/zqan/xiying-release/releases/download/xiying-android-0.2.11/xiying-android-0.2.11-arm64.apk",
-  "sha256": "c9667c219e5e460904fb4f590ee7f9aac20fcbb2be772d7364326ef28a24e42f",
-  "size": 32254134,
-  "notes": "0.2.11 更新：首次启动向导与设置页恢复 17 个 TVBox 预设源（13 条社区源 + 4 条 GitHub 聚合源）；继续支持苹果 CMS、规则爬虫 csp_XBPQ / csp_XYQHiker / csp_XYQ*、原生 csp_Bili*、JS 站点兼容层（QuickJS，drpy2 / 单文件 / dual / catvod）与 parses[] 外部解析，统一片源接口并播放请求头透传；新增兼容 Android 4.4+ 的独立「汐影 TV」客户端（另见 TV 版）。Android arm64，versionCode 2013。"
+  "version": "0.2.13",
+  "url": "https://ghproxy.io/https://github.com/zqan/xiying-release/releases/download/xiying-android-0.2.13/xiying-android-0.2.13-arm64.apk",
+  "sha256": "3e80587a473298812a383da53bf37ab1954f70978cd8bd88d88ad9ecf2d899c6",
+  "size": 32598198,
+  "notes": "0.2.13 更新：新增直播巡检与探活体系——设置页提供立即巡检、巡检计划（关闭/每天/按间隔）、时间、间隔、失败阈值、代理与金丝雀、自动清理选项与源健康摘要；双通道探活、错误页识别、默认只标记排序不自动删除、连续达到阈值才清理，自定义源全灭清空并停用保留配置、内置源全灭保留列表；定时巡检与自动清理默认关闭，设置保存在本机。继续支持 17 个 TVBox 预设源、统一 VodProvider 片源接口（苹果 CMS、规则爬虫、B 站、JS 站点与外部解析）、iOS 风格三栏海报、聚合搜索、书签、字幕、下载管理、直播与自动更新。Android arm64（minSdk 24），versionName 0.2.13 / versionCode 2015。"
 }
