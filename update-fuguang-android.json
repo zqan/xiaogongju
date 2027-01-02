@@ -1,11 +1,11 @@
 {
-  "version": "0.0.5",
-  "versionName": "0.0.5",
-  "versionCode": 5,
-  "url": "https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.5-android-arm64/fuguang-v0.0.5-android-arm64.apk",
-  "apk": "https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.5-android-arm64/fuguang-v0.0.5-android-arm64.apk",
-  "url_github": "https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.5-android-arm64/fuguang-v0.0.5-android-arm64.apk",
-  "sha256": "732c7b3939c644228f6915cb09bd1c046971d191740f542c26cdf42b440d118c",
-  "size": 23713976,
-  "notes": "浮光 Android 更新：修复本机观看记录断点续播，打开记录自动从上次位置继续播放，进度以 mm:ss 显示。"
+  "version": "0.0.6",
+  "versionName": "0.0.6",
+  "versionCode": 6,
+  "url": "https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.6-android-arm64/fuguang-v0.0.6-android-arm64.apk",
+  "apk": "https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.6-android-arm64/fuguang-v0.0.6-android-arm64.apk",
+  "url_github": "https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.6-android-arm64/fuguang-v0.0.6-android-arm64.apk",
+  "sha256": "c25ee212919f8a0e78ab72b7c7d2bd8d7d44ee5d558a6efcb637495038bffccc",
+  "size": 23169208,
+  "notes": "浮光 Android 0.0.6：新增番茄短剧、番茄畅听（12 站源）与播放页联合推荐；修复红果手机登录滑块获取异常与番茄短剧详情偶发空响应；登录态原子持久化加固；顶部站源菜单固定、手机全屏上下滑切集。"
 }

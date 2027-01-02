@@ -1,12 +1,12 @@
 {
-  "version": "0.0.6",
-  "url": "https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.6-win-x64/fuguang-v0.0.6-win-x64-setup.exe",
-  "url_github": "https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.6-win-x64/fuguang-v0.0.6-win-x64-setup.exe",
-  "sha256": "28451a7d19a64e29c4c9c3e6933197f6182a5ab375ea3f4561b53e8e971c055b",
-  "size": 36854662,
-  "portable_url": "https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.6-win-x64/fuguang-v0.0.6-win-x64.exe",
-  "portable_url_github": "https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.6-win-x64/fuguang-v0.0.6-win-x64.exe",
-  "portable_sha256": "75ee68187263c960742d2c1175a2953e2fd49dbf7c8003ac61541b614fb7f36d",
-  "portable_size": 21545472,
-  "notes": "浮光 Windows 更新：修复本机观看记录断点续播，打开记录自动从上次位置继续播放，进度以 mm:ss 显示。"
+  "version": "0.0.7",
+  "url": "https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.7-win-x64/fuguang-v0.0.7-win-x64-setup.exe",
+  "url_github": "https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.7-win-x64/fuguang-v0.0.7-win-x64-setup.exe",
+  "sha256": "709624ae71c66d0c0081c6b20f409aa81447098d1226a5d734c74b21b2e26959",
+  "size": 37019711,
+  "portable_url": "https://ghproxy.io/https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.7-win-x64/fuguang-v0.0.7-win-x64.exe",
+  "portable_url_github": "https://github.com/zqan/fuguang-release/releases/download/fuguang-0.0.7-win-x64/fuguang-v0.0.7-win-x64.exe",
+  "portable_sha256": "f4623b714a2f843bc77f6ea84429289e939ed627d33c2289d038bcd4b54c0fb5",
+  "portable_size": 21112320,
+  "notes": "浮光 Windows 0.0.7：新增番茄短剧、番茄畅听（12 站源）与播放页联合推荐（B站同主题拆分片段聚合 + 跨站同主题推荐）；修复番茄短剧详情偶发空响应；登录态原子持久化加固，桌面支持官方网页账号密码登录；顶部搜索栏与站源菜单吸顶固定。"
 }
