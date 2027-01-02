@@ -1,7 +1,7 @@
 {
-  "version": "0.2.13",
-  "url": "https://ghproxy.io/https://github.com/zqan/xiying-release/releases/download/xiying-0.2.13/xiying-0.2.13-win64-setup.exe",
-  "sha256": "e8c474ff4480cc360e98883a98bcfdd8d732ab41049aaf1b3da42f924d51e4b0",
-  "size": 9345457,
-  "notes": "0.2.13 更新：新增直播巡检与探活体系——设置页可立即巡检并配置巡检计划（关闭/每天/按间隔）、时间、间隔、连续失败阈值、HTTP 代理与金丝雀、是否自动清理及源健康列表；直连失败且代理金丝雀通过才回退，记录可用/未知/失败、延迟、通道与错误，识别 m3u8/HTML/文本/JSON/XML 错误页；默认只标记排序不自动删除，连续达到阈值才清理，自定义源全灭清空并停用但保留配置、内置源全灭保留列表；定时巡检与自动清理默认关闭，设置保存在本机。继续支持 17 个 TVBox 预设源、统一 VodProvider 片源接口（苹果 CMS、规则爬虫、B 站、JS 站点与 parses[] 外部解析）、macOS 风格界面、聚合搜索、字幕、下载管理与断流重连；Windows per-user 安装无需管理员权限。"
+  "version": "0.2.14",
+  "url": "https://ghproxy.io/https://github.com/zqan/xiying-release/releases/download/xiying-0.2.14/xiying-0.2.14-win64-setup.exe",
+  "sha256": "1e351543dd60bad11bdeb026e286b1eb297da985bcdc6bc70519e3b0a58249ab",
+  "size": 9354444,
+  "notes": "0.2.14 更新：配置导入的直播源拆为独立直播源——TVBox lives[] 按源名称新建独立自定义源，不再并入内置直播源，重复导入按 URL 更新内容并保留已有名称，旧版无 id 的导入订阅启动/导入时自动迁移；手机、电脑与 TV 端直播页均提供直播源选择（内置源与各独立源切换，保留源内 group-title 分组）；手机版播放新增全屏与全屏下 90° 旋转（↺/↻ 四向循环、沉浸系统栏与挖孔适配）。延续直播巡检与探活体系、17 个 TVBox 预设源、统一 VodProvider 片源接口（苹果 CMS、规则爬虫、原生 B 站、JS 站点、parses[] 外部解析）、macOS 风格界面、聚合搜索、字幕、下载管理与断流重连；Windows 用户目录安装无需管理员权限。"
 }
